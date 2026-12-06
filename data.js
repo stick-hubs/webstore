@@ -1,0 +1,148 @@
+/* Everything in the Stick Hubs Web Store. Files that live on the main Stick Hubs site use paths that start with "/". */
+var STORE = {
+  site: 'https://stick-hubs.github.io/',
+  items: [
+    {
+      id: 'mx-launcher', kind: 'app', name: 'MX Launcher', category: 'Games', publisher: 'CloudSoft', version: '1.0', isNew: true, date: '6 Dec 2026',
+      icon: 'img/mx-launcher.png', color: '#b3141b',
+      tagline: 'All your BluePixel games in one place, played in the MX Client.',
+      desc: 'MX Launcher keeps your BluePixel games together. Put your .sl2 games in the MX launcher folder (MX Launcher makes it for you), pick one and press Play MX games. It opens in the MX Client, a game player in the style of the old Flash Player: the game in the middle with black on both sides.',
+      features: [
+        'Your own games folder: MX Launcher makes a folder called "MX launcher" in your home folder. New games show up by themselves.',
+        'Drag and drop: drag .sl2 games onto the window to add them.',
+        'MX Client: File, View, Control and Help menus with Play, Restart, Pause, Mute sound and Full screen.',
+        'Plays 2D and 3D games, including Brick Battle, Stick Legions II, Hollow Manor and Stick Physics.',
+        'Sharp, high quality picture and square screens, like Stick War and Stick Empires.',
+        'Works without the internet.'
+      ],
+      shots: ['img/mx-shot-1.jpg', 'img/mx-shot-2.jpg'],
+      download: { app: 'mx-launcher', windows: 110675177, 'mac-arm64': 118962776 },
+      whatsnew: 'First version: the MX Launcher and the MX Client, with 3D game support.'
+    },
+    {
+      id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'CloudSoft', version: '1.1', isNew: false, date: '2026',
+      icon: '/downloads/swiftnet-icon.png', color: '#2a6ab8',
+      tagline: 'A fast web browser made for Stick Hubs, with an offline game Arcade.',
+      desc: 'A fast web browser built on Chromium, the same engine as Chrome, made for Stick Hubs. It has tabs, bookmarks, history, downloads, find on page and zoom, plus things only SwiftNet can do.',
+      features: [
+        'Arcade, plays offline: download Stick Legions II, League of Nations and Hollow Manor once, then play them with no internet.',
+        'Opens BluePixel games: double-click a .sl2 file and it plays right away.',
+        'Stick Hubs built in: your messages, friend requests and notifications next to any page.',
+        'Ad blocker: stops ads and trackers so pages load faster. Turn it off for any site.',
+        'New tab page with a clock, the weather, search, your offline games and your favourite sites.',
+        'Badges, screenshots, picture in picture and six looks, from Windows 7 Aero to Stick Legions Carthage and Celts.',
+        'Claude panel: chat with Claude next to any page (with a free claude.ai account).',
+        'Private: your history and bookmarks stay on your computer.'
+      ],
+      shots: [],
+      download: { app: 'swiftnet', windows: 111178628, 'mac-arm64': 119762940 },
+      whatsnew: 'Version 1.1: new features and fixes.'
+    },
+    {
+      id: 'hvs-office', kind: 'app', name: 'HVS Office', category: 'Productivity', publisher: 'CloudSoft', version: '1.0', date: '2026',
+      icon: '/downloads/hvs-office-icon.png', color: '#2f7d32',
+      tagline: 'Writer, Calc and Slides in the classic 2010 ribbon style.',
+      desc: 'Three office programs in the classic 2010 ribbon style: HVS Writer for documents, HVS Calc for spreadsheets and HVS Slides for presentations.',
+      features: [
+        'Real Office files: open and save Word (.docx), Excel (.xlsx) and PowerPoint (.pptx).',
+        'HVS Writer: fonts, colors, styles, tables, pictures, find and replace, PDF.',
+        'HVS Calc: formulas like =SUM, =AVERAGE and =IF, sorting, and column, line and pie charts.',
+        'HVS Slides: themes, shapes, pictures, transitions and full-screen slide shows.',
+        'Saves by itself as you go, and works without the internet.'
+      ],
+      shots: [],
+      download: { app: 'hvs-office', windows: 109478841, 'mac-arm64': 117388331 },
+      whatsnew: 'First version.'
+    },
+    {
+      id: 'media-player', kind: 'app', name: 'Media Player', category: 'Music and video', publisher: 'CloudSoft', version: '1.0', date: '2026',
+      icon: '/downloads/media-player-icon.png', color: '#1d5fa8',
+      tagline: 'A classic glossy music and video player for your own files.',
+      desc: 'A classic-style music and video player with a glossy blue look, made for the songs and videos on your computer.',
+      features: [
+        'Your library: add your Music folder and it finds every song, with titles, artists, albums and cover art.',
+        'Playlists, shuffle and repeat. Browse by artist or album.',
+        'Visualizations: Bars, Alchemy, Wave and Starfield dance to your music.',
+        'Plays MP3, M4A, AAC, WAV, OGG, FLAC, Opus, MP4, WebM and MOV.',
+        'Your keyboard\'s play and next keys work.'
+      ],
+      shots: [],
+      download: { app: 'media-player', windows: 109487542, 'mac-arm64': 117391749 },
+      whatsnew: 'First version.'
+    },
+    {
+      id: 'lock-in-prayer', kind: 'app', name: 'Lock in: Prayer', category: 'Lifestyle', publisher: 'CloudSoft', version: '1.0', date: '2026',
+      icon: '/downloads/lock-in-prayer-icon.png', color: '#0f7a5c',
+      tagline: 'Never skip a prayer: it locks your computer until you pray.',
+      desc: 'When it\'s time for Subuh, Dzuhur, Ashar, Maghrib or Isya, Lock in: Prayer locks your computer. Put your laptop or webcam at the side of your prayer mat and pray: the camera sees you berdiri, ruku\', sujud and duduk, counts your rakaat, and unlocks when you finish.',
+      features: [
+        'Prayer times for your city, anywhere in the world, with the Kemenag (Indonesia) method and 11 others.',
+        'Counts your rakaat: 2 for Subuh, 4 for Dzuhur, Ashar and Isya, 3 for Maghrib.',
+        'Your stats: your streak, how many prayers you\'ve done, and the last 7 days.',
+        'Honest buttons for the mosque, travelling, or being sick or haid. Emergency opens it for 20 minutes.',
+        'Private: the camera picture stays on your computer and is never saved or sent anywhere.',
+        'Practice mode: try the camera any time without locking.'
+      ],
+      shots: [],
+      download: { app: 'lock-in-prayer', windows: 106609886, 'mac-arm64': 119585958 },
+      note: 'Allow the camera when it asks. It runs in the menu bar (Mac) or the tray (Windows) and starts with your computer.',
+      whatsnew: 'First version.'
+    },
+    {
+      id: 'bluepixel', kind: 'web', name: 'BluePixel', category: 'Game maker', publisher: 'CloudSoft', version: '1.5.1', date: '2026',
+      iconSvg: '<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#2a6ab8"/><path d="M26 12 h12 M28 12 v14 L16 48 a3.5 3.5 0 0 0 3 5 h26 a3.5 3.5 0 0 0 3-5 L36 26 V12" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M21 40 h22" stroke="#ffcf3f" stroke-width="4" stroke-linecap="round"/></svg>',
+      color: '#2a6ab8',
+      tagline: 'Make your own games with blocks or Latin Script code, in 2D and 3D.',
+      desc: 'Make your own games with blocks or text code. Physics, ragdolls, effects, online multiplayer, the Stickman battle pack, Latin Script 2D and 3D, and Publish to share your game on the Game Hub.',
+      features: [
+        'Blocks or Latin Script: start with blocks, then write real code when you\'re ready.',
+        'Latin Script 3D: make 3D games in the classic 2006 brick style.',
+        'Physics, ragdolls, effects and online multiplayer.',
+        'Save your game as a .sl2 file and play it in MX Launcher or SwiftNet.',
+        'Publish to share your game on the Game Hub.'
+      ],
+      shots: [],
+      open: '/lab/', more: '/bluepixel.html',
+      note: 'Windows and Mac: BluePixel 2.0 coming soon.',
+      whatsnew: 'Green Run button and square game screens.'
+    },
+    {
+      id: 'latin-script', kind: 'web', name: 'Latin Script', category: 'Coding', publisher: 'CloudSoft', version: '3D', date: '2026',
+      iconSvg: '<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#6a3fb8"/><path d="M22 20 L12 32 L22 44 M42 20 L52 32 L42 44" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M35 16 L29 48" stroke="#ffcf3f" stroke-width="5" stroke-linecap="round"/></svg>',
+      color: '#6a3fb8',
+      tagline: 'A friendlier JavaScript for making 2D and 3D games.',
+      desc: 'Latin Script is a better JavaScript: types catch mistakes before your code runs, errors are friendly, and it makes 2D and 3D games right in your browser.',
+      features: ['Types catch mistakes early, with friendly errors and tips.', '2D games and 3D games in the classic brick style.', 'Save your game as a .sl2 file.'],
+      shots: [], open: '/latin.html', more: '/latin-docs.html'
+    },
+    {
+      id: 'swiss', kind: 'web', name: 'Swiss', category: 'Search', publisher: 'CloudSoft', version: 'Web', date: '2026',
+      iconSvg: '<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#3f86c9"/><circle cx="28" cy="28" r="12" fill="none" stroke="#fff" stroke-width="5"/><path d="M37 37 L50 50" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>',
+      color: '#3f86c9',
+      tagline: 'A calm, simple search engine inside Stick Hubs.',
+      desc: 'A calm, simple search engine right inside Stick Hubs, for everyone. Big clear text and no clutter. It has its own robot, SwissBot, that reads safe websites every day, plus quick answers for weather, maps, word meanings, books and sums.',
+      features: ['Big clear text and no clutter.', 'SwissBot reads safe websites every day.', 'Quick answers for weather, maps, word meanings, books and sums.'],
+      shots: [], open: '/swiss.html'
+    }
+  ],
+  games: [
+    { id: 'brick-battle', name: 'Brick Battle', category: '3D arena', cover: '/games/brickbattle.jpg', zip: '/zips/Brick_Battle.zip', isNew: true, threeD: true,
+      desc: 'Blue team vs Red team in a classic 2006-style 3D brick arena. Fight with a sword, rockets and bombs, and blow the enemy fort apart brick by brick. First team to 20 wipeouts wins. Plays in MX Launcher or BluePixel.' },
+    { id: 'stick-legions-2', name: 'Stick Legions II: Age of Wars', category: 'Strategy', cover: '/hero2.jpg', zip: '/zips/Stick_Legions_II_V2.6.zip',
+      desc: 'Build an army and destroy the enemy statue. Upgrades, abilities, the Carthage and Celt factions, Gold Rush, skins, four campaigns and online play.' },
+    { id: 'hollow-manor', name: 'Hollow Manor', category: 'Point and click', cover: '/games/hollow.jpg', zip: '/zips/Hollow_Manor_V1.0.zip',
+      desc: 'Your cat Pumpkin ran into the old Hollow Manor on a stormy night. Explore 7 rooms, solve puzzles and help Lily, a friendly ghost, find her lost music box key.' },
+    { id: 'league-of-nations', name: 'League of Nations', category: 'War strategy', cover: '/games/league.jpg', zip: '/zips/League_of_Nations_V1.0.zip',
+      desc: 'Lead a nation in the Great War with infantry, cavalry, artillery and tanks. Beat a nation and draw its new border by hand, but its allies can say NO. Make your own Europe in the Map Maker.' },
+    { id: 'stick-physics', name: 'Stick Physics', category: 'Ragdoll sandbox', cover: '/games/physics.jpg', zip: '/zips/Stick_Physics.zip',
+      desc: 'A ragdoll sandbox like Melon Playground. Drop in stickmen, crates, melons, swords, cannons, bombs and TNT, then drag, throw, pin, slice and blow things up.' },
+    { id: 'zombie-survival', name: 'Zombie Survival 2009', category: 'Survival', cover: '/games/zombie2009.jpg', zip: '/zips/Zombie_Survival_2009.zip', web: true,
+      desc: 'Hold out against waves of zombies across 5 nights: the city, an old school, a dark forest, a shopping mall and a military base. Play alone or online with up to 10 friends.' },
+    { id: 'battle-chess', name: 'Battle Chess', category: 'Chess', cover: '/games/battlechess.jpg', zip: '/zips/Battle_Chess.zip',
+      desc: 'Real chess with Stick Legions armies. Every capture is a fight. Play the computer (Easy or Normal) or a friend.' },
+    { id: 'sort-it', name: 'Sort It!', category: 'Quiz', cover: '/games/sortit.jpg', zip: '/zips/Sort_It_Quiz.zip',
+      desc: 'Organic or non-organic? Tap the right bin before time runs out. 15 questions from 20 items, with stars at the end and a high score board.' },
+    { id: 'age-of-war', name: 'Age of War Mobile', category: 'Strategy', cover: '/games/ageofwar.jpg', zip: '/zips/Age_of_War_Mobile.zip',
+      desc: 'Train units through the Stone Age, Medieval and Modern ages, and call down a meteor.' }
+  ]
+};
