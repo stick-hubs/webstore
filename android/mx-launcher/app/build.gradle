@@ -1,0 +1,36 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'io.github.stickhubs.mx'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'io.github.stickhubs.mx'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+    signingConfigs {
+        release {
+            // the CloudSoft key: the build workflow unlocks it with the password kept in GitHub's secrets
+            storeFile file(System.getenv('CS_KEYSTORE') ?: 'none.jks')
+            storePassword System.getenv('CS_KEY_PASS') ?: ''
+            keyAlias 'cloudsoft'
+            keyPassword System.getenv('CS_KEY_PASS') ?: ''
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.11.0'
+}

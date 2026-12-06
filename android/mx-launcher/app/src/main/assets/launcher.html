@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MX Launcher</title>
+<style>
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; min-height: 100%; background: linear-gradient(#4a1d20, #240c0e) fixed; color: #fbe9e6; font: 15px system-ui, "Segoe UI", Roboto, sans-serif; -webkit-user-select: none; user-select: none; }
+header { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px; padding: calc(10px + env(safe-area-inset-top)) 14px 10px;
+  background: linear-gradient(#f07a6e, #c8322c 50%, #a8211d 51%, #86160f); border-bottom: 1px solid #222; text-shadow: 0 1px 0 #5a0a08; }
+header img { width: 34px; height: 34px; }
+header b { font-size: 19px; }
+header small { display: block; font-size: 11px; opacity: .85; font-weight: normal; }
+main { padding: 14px 14px calc(110px + env(safe-area-inset-bottom)); }
+h2 { margin: 6px 2px 10px; font-size: 13px; letter-spacing: .5px; color: #ffd23f; text-transform: uppercase; }
+.list { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+.g { position: relative; border-radius: 10px; overflow: hidden; background: #2c1112; border: 1px solid #3e1a1b; }
+.g:active { transform: scale(.98); }
+.g .cv { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: #5c1a17 url(mx.svg) center/55% no-repeat; }
+.g .t { padding: 8px 10px 10px; }
+.g b { display: block; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.g small { color: #d29a92; font-size: 11.5px; }
+.g .del { position: absolute; top: 6px; right: 6px; width: 30px; height: 30px; border-radius: 50%; border: 0; background: rgba(0,0,0,.55); color: #fff; font-size: 15px; }
+.empty { text-align: center; color: #e2b8b2; line-height: 1.6; padding: 40px 10px; }
+.empty .f { font-size: 60px; line-height: 1; }
+.empty code { background: #3a1416; color: #ffd23f; padding: 2px 6px; border-radius: 3px; }
+.bottom { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 14px calc(12px + env(safe-area-inset-bottom)); display: flex; gap: 10px;
+  background: linear-gradient(rgba(36,12,14,0), #240c0e 30%); }
+.bottom button { flex: 1; height: 54px; border-radius: 10px; font: 600 16px system-ui, sans-serif; color: #fff; }
+.add { border: 1px solid #0d2a0d; background: linear-gradient(#7fe07f, #2fa82f 55%, #238a23); text-shadow: 0 1px 0 #145214; }
+.get { border: 1px solid #111; background: linear-gradient(#8a2e29, #5c1a17); }
+.note { font-size: 12px; color: #c08a84; margin: 18px 2px 0; line-height: 1.5; }
+</style>
+</head>
+<body>
+<header><img src="mx.svg" alt=""><span><b>MX Launcher</b><small>by CloudSoft</small></span></header>
+<main>
+  <h2 id="count">My games</h2>
+  <div class="list" id="list"></div>
+  <p class="note">Tap a game to play it. Games are kept in MX Launcher's own <b>MX launcher</b> folder on this phone.<br>No internet needed to play.</p>
+</main>
+<div class="bottom"><button class="add" id="add">＋ Add games</button><button class="get" id="get">Get games</button></div>
+<script>
+var COVERS = [[/stick.?legions.?(ii|2)|tutorial/i, 'hero2.jpg'], [/hollow/i, 'hollow.jpg'], [/league/i, 'league.jpg'], [/chess/i, 'chess.jpg'],
+  [/physics/i, 'physics.jpg'], [/age.?of.?war/i, 'ageofwar.jpg'], [/sort.?it/i, 'sortit.jpg'], [/zombie/i, 'zombie2009.jpg'], [/brick.?battle/i, 'brickbattle.jpg']];
+function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function pretty(f) { return f.replace(/\.(sl2|sl|sb3)$/i, '').replace(/_+/g, ' ').replace(/\s+V\d+(\.\d+)*$/i, '').trim(); }
+function size(n) { return n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB'; }
+function refresh() {
+  var games = [];
+  try { games = JSON.parse(MXApp.list()); } catch (e) { games = []; }
+  document.getElementById('count').textContent = 'My games (' + games.length + ')';
+  var box = document.getElementById('list');
+  if (!games.length) {
+    box.style.display = 'block';
+    box.innerHTML = '<div class="empty"><div class="f">📁</div>No games yet.<br><br>Download a game from Stick Hubs, then tap<br><b>＋ Add games</b> and pick the <code>.sl2</code> file.<br><small>(If it downloaded as a .zip, open the zip in your Files app first.)</small></div>';
+    return;
+  }
+  box.style.display = '';
+  box.innerHTML = games.map(function (g) {
+    var c = (COVERS.find(function (x) { return x[0].test(g.file); }) || [])[1];
+    return '<div class="g" data-file="' + esc(g.file) + '"><img class="cv" alt=""' + (c ? ' src="covers/' + c + '"' : '') + '>' +
+      '<div class="t"><b>' + esc(pretty(g.file)) + '</b><small>' + size(g.size) + '</small></div>' +
+      '<button class="del" data-del="' + esc(g.file) + '" aria-label="Remove">✕</button></div>';
+  }).join('');
+}
+document.getElementById('list').addEventListener('click', function (e) {
+  var d = e.target.closest('[data-del]');
+  if (d) {
+    var f = d.getAttribute('data-del');
+    if (confirm('Remove ' + pretty(f) + ' from MX Launcher?')) { MXApp.remove(f); refresh(); }
+    return;
+  }
+  var g = e.target.closest('.g');
+  if (g) MXApp.play(g.getAttribute('data-file'));
+});
+document.getElementById('add').onclick = function () { MXApp.add(); };
+document.getElementById('get').onclick = function () { MXApp.open('https://stick-hubs.github.io/webstore/#/games'); };
+document.addEventListener('visibilitychange', function () { if (!document.hidden) refresh(); });
+refresh();
+</script>
+</body>
+</html>
