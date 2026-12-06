@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New tab</title>
+<style>
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; min-height: 100%; }
+body { font: 15px system-ui, "Segoe UI", Roboto, sans-serif; color: #fff; padding: 28px 18px 40px;
+  background: radial-gradient(ellipse 80% 50% at 50% 0, rgba(205,235,255,.55), rgba(205,235,255,0) 70%), linear-gradient(180deg, #1d4f91 0%, #2b6cb5 45%, #4b8fd6 100%) fixed; }
+.clock { font-size: 54px; font-weight: 300; letter-spacing: 1px; text-shadow: 0 2px 8px rgba(0,0,0,.25); }
+.date { opacity: .85; margin-top: 2px; }
+form { display: flex; gap: 8px; margin: 24px 0 8px; }
+input { flex: 1; min-width: 0; height: 48px; border-radius: 24px; border: 0; padding: 0 18px; font: 16px system-ui, sans-serif; color: #1e2a3a; box-shadow: 0 4px 14px rgba(0,0,0,.2); outline: none; }
+button { height: 48px; padding: 0 18px; border-radius: 24px; border: 0; font: 600 15px system-ui, sans-serif; color: #fff; background: #e2412d; box-shadow: 0 4px 14px rgba(0,0,0,.2); }
+h2 { font-size: 14px; margin: 24px 2px 10px; opacity: .9; font-weight: 600; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.grid a { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 4px; border-radius: 14px; color: #fff; text-decoration: none; font-size: 12px;
+  background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.25); text-align: center; }
+.grid a:active { background: rgba(255,255,255,.28); }
+.grid b { width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; color: #fff; }
+.arcade { display: flex; align-items: center; gap: 14px; margin-top: 22px; padding: 16px; border-radius: 16px; color: #fff; text-decoration: none;
+  background: linear-gradient(180deg, #8fe08a, #3fae3a 50%, #2f9a2b 51%, #57c552); border: 1px solid #1f6b1c; box-shadow: 0 4px 14px rgba(0,0,0,.2); }
+.arcade span { font-size: 34px; }
+.arcade small { display: block; opacity: .9; font-size: 12.5px; }
+.foot { margin-top: 26px; font-size: 12px; opacity: .75; text-align: center; }
+</style>
+</head>
+<body>
+<div class="clock" id="clock">--:--</div>
+<div class="date" id="date"></div>
+<form id="f"><input id="q" placeholder="Search the web" autocomplete="off" enterkeyhint="search"><button>Search</button></form>
+<a class="arcade" href="swiftnet:arcade"><span>🎮</span><div><b>Arcade</b><small>Play BluePixel games, even with no internet</small></div></a>
+<h2>Shortcuts</h2>
+<div class="grid">
+  <a href="https://stick-hubs.github.io/"><b style="background:#2a6ab8">S</b>Stick Hubs</a>
+  <a href="https://stick-hubs.github.io/games.html"><b style="background:#e2603c">G</b>Game Hub</a>
+  <a href="https://stick-hubs.github.io/webstore/"><b style="background:#3cb22c">W</b>Web Store</a>
+  <a href="https://stick-hubs.github.io/swiss.html"><b style="background:#3f86c9">🔍</b>Swiss</a>
+  <a href="https://stick-hubs.github.io/friends.html"><b style="background:#9b4fd6">F</b>Friends</a>
+  <a href="https://stick-hubs.github.io/forum.html"><b style="background:#c9a227">💬</b>Forum</a>
+  <a href="https://stick-hubs.github.io/books.html"><b style="background:#8b5a2b">📖</b>Books</a>
+  <a href="https://stick-hubs.github.io/lab/"><b style="background:#1d4f91">⚗</b>BluePixel</a>
+</div>
+<div class="foot">SwiftNet 1.2 · CloudSoft · ad blocker on</div>
+<script>
+function tick() {
+  var d = new Date();
+  document.getElementById('clock').textContent = d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+  document.getElementById('date').textContent = d.toLocaleDateString([], { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+}
+tick(); setInterval(tick, 1000);
+document.getElementById('f').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var q = document.getElementById('q').value.trim();
+  if (q) location.href = 'swiftnet:search?q=' + encodeURIComponent(q);
+});
+</script>
+</body>
+</html>

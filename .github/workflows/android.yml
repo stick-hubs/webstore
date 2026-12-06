@@ -49,14 +49,17 @@ jobs:
           echo "CS_KEYSTORE=$KEY" >> "$GITHUB_ENV"
       - name: Build MX Launcher
         run: gradle -p android/mx-launcher assembleRelease --no-daemon --stacktrace
+      - name: Build SwiftNet
+        run: gradle -p android/swiftnet assembleRelease --no-daemon --stacktrace
       - name: Put the apps in the Web Store
         run: |
           mkdir -p downloads/android
           cp android/mx-launcher/app/build/outputs/apk/release/app-release.apk downloads/android/MX-Launcher.apk
+          cp android/swiftnet/app/build/outputs/apk/release/app-release.apk downloads/android/SwiftNet.apk
           python3 - <<'PY'
           import hashlib, json, os, subprocess
           out = {}
-          for key, name, version in [('mx-launcher', 'MX-Launcher.apk', '1.0')]:
+          for key, name, version in [('mx-launcher', 'MX-Launcher.apk', '1.0'), ('swiftnet', 'SwiftNet.apk', '1.2')]:
               p = 'downloads/android/' + name
               data = open(p, 'rb').read()
               out[key] = {'name': name, 'size': len(data), 'sha256': hashlib.sha256(data).hexdigest(), 'version': version}
