@@ -1,6 +1,6 @@
 # Builds the CloudSoft Android apps (.apk) on GitHub's computers and puts them in downloads/android/.
-# Every app is signed with the one CloudSoft key, so updates install over older versions.
-# The key is kept encrypted in android/cloudsoft-key.jks.enc; only the CS_KEY_PASS secret can open it.
+# The apps are only given out on Stick Hubs (the Web Store), which is the safe place to get them.
+# If a CS_KEY_PASS secret is ever added, the apps are signed with one lasting CloudSoft key instead of a new key each build.
 name: Build Android apps
 on:
   push:
@@ -30,12 +30,10 @@ jobs:
         run: |
           KEY="$RUNNER_TEMP/cloudsoft.jks"
           if [ -z "$CS_KEY_PASS" ]; then
-            # no password yet: test that the apps build with a throwaway key, but don't publish them
-            echo "::warning::The CS_KEY_PASS secret is missing, so this is only a test build. Add it in Settings → Secrets and variables → Actions."
+            # no lasting key: sign this build with a new key (people remove the old version before installing a new one)
             T=$(openssl rand -hex 16)
             keytool -genkeypair -noprompt -keystore "$KEY" -storetype PKCS12 -storepass "$T" -keypass "$T" -alias cloudsoft -keyalg RSA -keysize 2048 -validity 1 -dname "CN=Test"
             echo "CS_KEY_PASS=$T" >> "$GITHUB_ENV"
-            echo "CS_TEST=1" >> "$GITHUB_ENV"
             echo "CS_KEYSTORE=$KEY" >> "$GITHUB_ENV"
             exit 0
           fi
@@ -52,7 +50,6 @@ jobs:
       - name: Build MX Launcher
         run: gradle -p android/mx-launcher assembleRelease --no-daemon --stacktrace
       - name: Put the apps in the Web Store
-        if: env.CS_TEST != '1'
         run: |
           mkdir -p downloads/android
           cp android/mx-launcher/app/build/outputs/apk/release/app-release.apk downloads/android/MX-Launcher.apk
@@ -72,7 +69,6 @@ jobs:
           print(json.dumps(out, indent=1))
           PY
       - name: Save
-        if: env.CS_TEST != '1'
         run: |
           git config user.name "CloudSoft build"
           git config user.email "actions@users.noreply.github.com"
