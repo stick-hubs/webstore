@@ -20,7 +20,7 @@ var STORE = {
       whatsnew: 'First version: the MX Launcher and the MX Client, with 3D game support.'
     },
     {
-      id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'CloudSoft', version: '1.1', isNew: false, date: '2026',
+      id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'CloudSoft', version: '1.2', isNew: true, date: '2026',
       icon: '/downloads/swiftnet-icon.png', color: '#2a6ab8',
       tagline: 'A fast web browser made for Stick Hubs, with an offline game Arcade.',
       desc: 'A fast web browser built on Chromium, the same engine as Chrome, made for Stick Hubs. It has tabs, bookmarks, history, downloads, find on page and zoom, plus things only SwiftNet can do.',
@@ -31,12 +31,13 @@ var STORE = {
         'Ad blocker: stops ads and trackers so pages load faster. Turn it off for any site.',
         'New tab page with a clock, the weather, search, your offline games and your favourite sites.',
         'Badges, screenshots, picture in picture and six looks, from Windows 7 Aero to Stick Legions Carthage and Celts.',
+        'Ribbon like File Explorer: Home, View and Tools tabs with Windows 7 style icons. The blue File tab opens your settings.',
         'Claude panel: chat with Claude next to any page (with a free claude.ai account).',
         'Private: your history and bookmarks stay on your computer.'
       ],
-      shots: [],
-      download: { app: 'swiftnet', windows: 111178628, 'mac-arm64': 119762940 },
-      whatsnew: 'Version 1.1: new features and fixes.'
+      download: { app: 'swiftnet', windows: 111171576, 'mac-arm64': 119771476 },
+      shots: ['img/swiftnet-ribbon.jpg', 'img/swiftnet-file.jpg'],
+      whatsnew: 'Version 1.2: a File Explorer style ribbon with Home, View and Tools tabs and Windows 7 style icons. The blue File tab opens your settings: look, search engine, ad blocker and bookmarks bar.'
     },
     {
       id: 'hvs-office', kind: 'app', name: 'HVS Office', category: 'Productivity', publisher: 'CloudSoft', version: '1.0', date: '2026',
