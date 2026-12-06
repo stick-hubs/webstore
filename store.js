@@ -26,6 +26,7 @@
       });
     });
   }
+  var android = {};
   var items = STORE.items, games = STORE.games, community = null;
   var byId = function (id) { return items.filter(function (a) { return a.id === id; })[0]; };
   var gameById = function (id) { return games.filter(function (g) { return g.id === id; })[0]; };
@@ -97,16 +98,25 @@
     }
     var d = a.download, mac = { key: 'mac-arm64', label: 'Mac (Apple chip)' }, win = { key: 'windows', label: 'Windows' };
     var order = MY === 'mac' ? [mac, win] : [win, mac];
-    return order.map(function (p, i) {
-      return '<a class="btn ' + (i === 0 ? 'green big' : 'light') + '" href="download.html?app=' + d.app + '&file=' + p.key + '">Get for ' + p.label + ' <small>' + mb(d[p.key]) + '</small></a>';
-    }).join('') + '<span class="sub">Mac (Intel): coming later</span>';
+    var apk = android[a.id];
+    var btns = order.map(function (p, i) {
+      return '<a class="btn ' + (i === 0 && MY !== 'phone' ? 'green big' : 'light') + '" href="download.html?app=' + d.app + '&file=' + p.key + '">Get for ' + p.label + ' <small>' + mb(d[p.key]) + '</small></a>';
+    });
+    if (apk) {
+      var ab = '<a class="btn ' + (MY === 'phone' ? 'green big' : 'light') + '" href="downloads/android/' + apk.name + '" download>Get for Android <small>' + (apk.size / 1048576).toFixed(1) + ' MB</small></a>';
+      if (MY === 'phone') btns.unshift(ab); else btns.push(ab);
+    }
+    return btns.join('') + '<span class="sub">Mac (Intel): coming later</span>';
   }
   function appPage(a) {
     if (!a) return notFound();
     document.title = a.name + ' · Stick Hubs Web Store';
     var help = a.kind === 'web' ? '' :
       '<div class="note"><b>Windows:</b> no install needed, just open it. If Windows says it protected your PC, click <b>More info</b>, then <b>Run anyway</b>.<br>' +
-      '<b>Mac:</b> unzip, drag ' + esc(a.name) + ' to Applications, then right-click it and choose <b>Open</b> the first time.' + (a.note ? '<br>' + esc(a.note) : '') + '</div>';
+      '<b>Mac:</b> unzip, drag ' + esc(a.name) + ' to Applications, then right-click it and choose <b>Open</b> the first time.' + (a.note ? '<br>' + esc(a.note) : '') + '</div>' +
+      (android[a.id] ? '<div class="note"><b>Android:</b> open the downloaded .apk. Your phone asks to allow installing apps from your browser: tap <b>Settings</b>, turn on <b>Allow</b>, then go back and tap <b>Install</b>. ' +
+        'To update, remove the old version first.<br><b>Only download CloudSoft apps here on Stick Hubs: this is the safe version.</b> Copies from other websites could be changed.' +
+        '<br><small>SHA-256: ' + esc(android[a.id].sha256) + '</small></div>' : '');
     main.innerHTML = '<a class="back" href="#/">‹ Back</a><div class="app-top"><div class="card side-card">' + icon(a) + '<h1>' + esc(a.name) + '</h1>' +
       '<span class="pub">' + esc(a.publisher) + '</span><span class="sub">' + esc(a.category) + ' · Free</span>' +
       '<div class="gets">' + getButtons(a) + '</div>' + (a.kind === 'web' && a.note ? '<div class="note">' + esc(a.note) + '</div>' : help) + '</div>' +
@@ -116,7 +126,7 @@
       (a.whatsnew ? '<div class="card section"><h2>What\'s new</h2><p>' + esc(a.whatsnew) + '</p></div>' : '') +
       '<div class="card section"><h2>Additional information</h2><div class="info">' +
       '<div><b>Published by</b>' + esc(a.publisher) + '</div><div><b>Version</b>' + esc(a.version) + '</div><div><b>Category</b>' + esc(a.category) + '</div>' +
-      (a.download ? '<div><b>Works on</b>Windows 10 and 11 (64-bit), Mac with an Apple chip</div><div><b>Size</b>Windows ' + mb(a.download.windows) + ' · Mac ' + mb(a.download['mac-arm64']) + '</div>' : '<div><b>Works on</b>Any modern web browser</div>') +
+      (a.download ? '<div><b>Works on</b>Windows 10 and 11 (64-bit), Mac with an Apple chip' + (android[a.id] ? ', Android 7 and newer' : '') + '</div><div><b>Size</b>Windows ' + mb(a.download.windows) + ' · Mac ' + mb(a.download['mac-arm64']) + '</div>' : '<div><b>Works on</b>Any modern web browser</div>') +
       '<div><b>Price</b>Free</div></div></div></div></div>';
   }
   function gamePage(g) {
@@ -230,5 +240,7 @@
     var q = $('#q').value.trim();
     if (q) location.hash = '#/search/' + encodeURIComponent(q);
   });
-  route();
+  // Android apps (.apk) built on GitHub, if there are any yet
+  fetch('downloads/android/files.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+    .then(function (j) { android = j || {}; route(); });
 })();
