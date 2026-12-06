@@ -13,6 +13,19 @@
     if (/Mac OS X|Macintosh/i.test(u)) return 'mac';
     return '';
   })();
+  // talk to the Stick Hubs server with your sign-in (Stick Hubs and the Web Store share it)
+  function session() { try { return localStorage.getItem('stick-hubs-session'); } catch (e) { return null; } }
+  function api(path, body) {
+    var headers = { 'content-type': 'application/json' }, t = session();
+    if (t) headers.authorization = 'Bearer ' + t;
+    return fetch(SERVER + path, { method: 'POST', headers: headers, body: JSON.stringify(body) }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (b) {
+        if (r.status === 401) { try { localStorage.removeItem('stick-hubs-session'); } catch (e) { /* ignore */ } }
+        if (!r.ok) throw new Error(b.error || ('Error ' + r.status));
+        return b;
+      });
+    });
+  }
   var items = STORE.items, games = STORE.games, community = null;
   var byId = function (id) { return items.filter(function (a) { return a.id === id; })[0]; };
   var gameById = function (id) { return games.filter(function (g) { return g.id === id; })[0]; };
@@ -30,6 +43,7 @@
     return '<a class="poster" href="#/game/' + g.id + '">' + (g.isNew ? '<span class="badge">New</span>' : '') + '<img src="' + esc(g.cover) + '" alt="" loading="lazy">' +
       '<div class="in"><b>' + esc(g.name) + '</b><span class="cat">' + esc(g.category) + ' · Free</span></div></a>';
   }
+  function stars(n) { var f = Math.round(n || 0); return '<span class="stars">' + '★★★★★'.slice(0, f) + '<span style="color:#c9d6e6">' + '★★★★★'.slice(f) + '</span></span>'; }
   function ctile(c) {
     return '<a class="tile ctile" href="#/community/' + encodeURIComponent(c.id) + '"><img class="ic" src="' + esc(c.icon) + '" alt="" loading="lazy">' +
       '<b>' + esc(c.name) + '</b><span class="cat">by @' + esc(c.owner) + '</span>' +
@@ -132,7 +146,28 @@
         '<div class="note">Made by @' + esc(c.owner) + ', not by Stick Hubs or CloudSoft. The owner checked it, but ask a grown-up before you install programs.</div></div>' +
         '<div>' + (c.shots && c.shots.length ? '<div class="card section" style="margin-top:0"><h2>Screenshots</h2><div class="shots">' + c.shots.map(function (s) { return '<img src="' + esc(s) + '" alt="Screenshot">'; }).join('') + '</div></div>' : '') +
         '<div class="card section"' + (c.shots && c.shots.length ? '' : ' style="margin-top:0"') + '><h2>Description</h2>' + (c.tagline ? '<p><b>' + esc(c.tagline) + '</b></p>' : '') +
-        '<p>' + esc(c.description).replace(/\n/g, '<br>') + '</p><p class="sub" style="margin-top:10px">Rate it or report it on the <a href="/store.html?classic#community">classic store page</a>.</p></div></div></div>';
+        '<p>' + esc(c.description).replace(/\n/g, '<br>') + '</p></div>' +
+        '<div class="card section"><h2>Ratings</h2><p class="sub" id="avg">' + (c.votes ? stars(c.stars) + ' ' + (+c.stars).toFixed(1) + ' out of 5 · ' + c.votes + (c.votes === 1 ? ' rating' : ' ratings') : 'No ratings yet. Be the first!') + '</p>' +
+        '<div class="rate" id="rate"><span>Rate it:</span>' + [1, 2, 3, 4, 5].map(function (n) { return '<button data-star="' + n + '" aria-label="' + n + ' stars">★</button>'; }).join('') + '<span class="sub" id="ratemsg"></span></div>' +
+        (session() ? '' : '<p class="sub"><a href="/account.html">Sign in to Stick Hubs</a> to rate or report apps.</p>') +
+        '<p style="margin-top:12px"><a href="#" id="report" class="reportlink">⚑ Report this app</a></p></div></div></div>';
+      main.querySelector('#rate').addEventListener('click', function (e) {
+        var b = e.target.closest('[data-star]'); if (!b) return;
+        if (!session()) { $('#ratemsg').innerHTML = '<a href="/account.html">Sign in</a> to rate apps.'; return; }
+        var n = +b.getAttribute('data-star');
+        api('/store/rate', { id: c.id, stars: n }).then(function (r) {
+          main.querySelectorAll('#rate [data-star]').forEach(function (x) { x.classList.toggle('on', +x.getAttribute('data-star') <= n); });
+          $('#ratemsg').textContent = 'Thanks! You gave it ' + n + ' ★' + (r.stars ? ' · now ' + (+r.stars).toFixed(1) + ' ★' : '');
+          community = null; // load fresh numbers next time
+        }, function (err) { $('#ratemsg').textContent = err.message; });
+      });
+      main.querySelector('#report').addEventListener('click', function (e) {
+        e.preventDefault();
+        if (!session()) { alert('Sign in to Stick Hubs to report an app.'); return; }
+        var why = prompt('What\'s wrong with this app? The owner of Stick Hubs will read it.');
+        if (!why || !why.trim()) return;
+        api('/store/report', { id: c.id, reason: why.trim() }).then(function (r) { alert(r.message || 'Thanks, the owner will check it.'); }, function (err) { alert(err.message); });
+      });
       main.querySelectorAll('.cget').forEach(function (b) {
         b.addEventListener('click', function (e) {
           if (!confirm('This app is made by @' + c.owner + ', not by Stick Hubs or CloudSoft. Only download things you trust, and ask a grown-up if you\'re not sure. Continue?')) e.preventDefault();

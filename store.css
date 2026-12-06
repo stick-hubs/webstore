@@ -142,3 +142,15 @@ footer img { vertical-align: -4px; margin-right: 5px; border-radius: 3px; }
   .tiles, .posters { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .tile { padding: 12px; }
 }
+
+/* ratings */
+.stars { color: #f0a800; letter-spacing: 1px; }
+.rate { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; margin-top: 8px; }
+.rate > span:first-child { margin-right: 6px; }
+.rate button { font-size: 26px; line-height: 1; color: #c9d6e6; background: none; border: 0; cursor: pointer; padding: 0 2px; }
+.rate:hover button { color: #f0a800; }
+.rate button:hover ~ button { color: #c9d6e6; }
+.rate button.on { color: #f0a800; }
+.rate .sub { margin-left: 10px; }
+.reportlink { color: #b3261e; font-size: 13px; text-decoration: none; }
+.reportlink:hover { text-decoration: underline; }
