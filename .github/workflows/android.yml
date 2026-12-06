@@ -28,11 +28,17 @@ jobs:
         env:
           CS_KEY_PASS: ${{ secrets.CS_KEY_PASS }}
         run: |
-          if [ -z "$CS_KEY_PASS" ]; then
-            echo "::error::The CS_KEY_PASS secret is missing. Add it in Settings → Secrets and variables → Actions, then run this again."
-            exit 1
-          fi
           KEY="$RUNNER_TEMP/cloudsoft.jks"
+          if [ -z "$CS_KEY_PASS" ]; then
+            # no password yet: test that the apps build with a throwaway key, but don't publish them
+            echo "::warning::The CS_KEY_PASS secret is missing, so this is only a test build. Add it in Settings → Secrets and variables → Actions."
+            T=$(openssl rand -hex 16)
+            keytool -genkeypair -noprompt -keystore "$KEY" -storetype PKCS12 -storepass "$T" -keypass "$T" -alias cloudsoft -keyalg RSA -keysize 2048 -validity 1 -dname "CN=Test"
+            echo "CS_KEY_PASS=$T" >> "$GITHUB_ENV"
+            echo "CS_TEST=1" >> "$GITHUB_ENV"
+            echo "CS_KEYSTORE=$KEY" >> "$GITHUB_ENV"
+            exit 0
+          fi
           if [ -f android/cloudsoft-key.jks.enc ]; then
             openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in android/cloudsoft-key.jks.enc -out "$KEY" -pass env:CS_KEY_PASS
           else
@@ -41,12 +47,12 @@ jobs:
               -alias cloudsoft -keyalg RSA -keysize 4096 -validity 36500 -dname "CN=CloudSoft, O=CloudSoft"
             openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -in "$KEY" -out android/cloudsoft-key.jks.enc -pass env:CS_KEY_PASS
           fi
+          echo "CS_KEY_PASS=$CS_KEY_PASS" >> "$GITHUB_ENV"
           echo "CS_KEYSTORE=$KEY" >> "$GITHUB_ENV"
       - name: Build MX Launcher
-        env:
-          CS_KEY_PASS: ${{ secrets.CS_KEY_PASS }}
         run: gradle -p android/mx-launcher assembleRelease --no-daemon --stacktrace
       - name: Put the apps in the Web Store
+        if: env.CS_TEST != '1'
         run: |
           mkdir -p downloads/android
           cp android/mx-launcher/app/build/outputs/apk/release/app-release.apk downloads/android/MX-Launcher.apk
@@ -66,6 +72,7 @@ jobs:
           print(json.dumps(out, indent=1))
           PY
       - name: Save
+        if: env.CS_TEST != '1'
         run: |
           git config user.name "CloudSoft build"
           git config user.email "actions@users.noreply.github.com"
