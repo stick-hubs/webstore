@@ -3,7 +3,7 @@ var STORE = {
   site: 'https://stick-hubs.github.io/',
   items: [
     {
-      id: 'mx-launcher', kind: 'app', name: 'MX Launcher', category: 'Games', publisher: 'CloudSoft', version: '1.0', isNew: true, date: '6 Dec 2026',
+      id: 'mx-launcher', kind: 'app', name: 'MX Launcher', category: 'Games', publisher: 'CloudSoft', version: '1.0.1', isNew: true, date: '6 Dec 2026',
       icon: 'img/mx-launcher.png', color: '#b3141b',
       tagline: 'All your BluePixel games in one place, played in the MX Client.',
       desc: 'MX Launcher keeps your BluePixel games together. Put your .sl2 games in the MX launcher folder (MX Launcher makes it for you), pick one and press Play MX games. It opens in the MX Client, a game player in the style of the old Flash Player: the game in the middle with black on both sides.',
@@ -16,8 +16,8 @@ var STORE = {
         'Works without the internet.'
       ],
       shots: ['img/mx-shot-1.jpg', 'img/mx-shot-2.jpg'],
-      download: { app: 'mx-launcher', windows: 110675177, 'mac-arm64': 118962776 },
-      whatsnew: 'First version: the MX Launcher and the MX Client, with 3D game support.'
+      download: { app: 'mx-launcher', windows: 110705993, 'mac-arm64': 118998894 },
+      whatsnew: 'Version 1.0.1: plays Age of Heroes, with online rooms for up to 10 players.'
     },
     {
       id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'CloudSoft', version: '1.2', isNew: true, date: '2026',
@@ -127,7 +127,9 @@ var STORE = {
     }
   ],
   games: [
-    { id: 'brick-battle', name: 'Brick Battle', category: '3D arena', cover: '/games/brickbattle.jpg', zip: '/zips/Brick_Battle.zip', isNew: true, threeD: true,
+    { id: 'age-of-heroes', name: 'Age of Heroes', category: 'MOBA · 5v5', cover: '/games/ageofheroes.jpg', zip: '/zips/Age_of_Heroes.zip', isNew: true, threeD: true,
+      desc: 'A battle arena like DotA in Warcraft III. Pick one of 10 heroes from the ages with 4 skills each, push 3 lanes with your soldiers, break the towers, buy items and destroy the enemy Wonder. Play the computer, or host an online room for up to 10 players.' },
+    { id: 'brick-battle', name: 'Brick Battle', category: '3D arena', cover: '/games/brickbattle.jpg', zip: '/zips/Brick_Battle.zip', threeD: true,
       desc: 'Blue team vs Red team in a classic 2006-style 3D brick arena. Fight with a sword, rockets and bombs, and blow the enemy fort apart brick by brick. First team to 20 wipeouts wins. Plays in MX Launcher or BluePixel.' },
     { id: 'stick-legions-2', name: 'Stick Legions II: Age of Wars', category: 'Strategy', cover: '/hero2.jpg', zip: '/zips/Stick_Legions_II_V2.6.zip',
       desc: 'Build an army and destroy the enemy statue. Upgrades, abilities, the Carthage and Celt factions, Gold Rush, skins, four campaigns and online play.' },

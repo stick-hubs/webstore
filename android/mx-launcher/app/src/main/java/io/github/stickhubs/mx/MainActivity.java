@@ -35,6 +35,8 @@ import java.io.OutputStream;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+import java.util.zip.ZipEntry;
+import java.util.zip.ZipInputStream;
 
 /**
  * MX Launcher for Android: the games list (launcher.html) and the MX Client player (player.html),
@@ -108,7 +110,7 @@ public class MainActivity extends Activity {
         if (uri == null) return false;
         String name = copyIn(uri);
         if (name == null) {
-            Toast.makeText(this, "MX Launcher can only open .sl2 games", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "MX Launcher can only open .sl2 games (or a Stick Hubs .zip with one inside)", Toast.LENGTH_LONG).show();
             return false;
         }
         play(name);
@@ -124,20 +126,41 @@ public class MainActivity extends Activity {
         return name == null ? null : new File(name).getName();
     }
 
-    /** Copy one picked file into the MX launcher folder. Returns its name, or null if it isn't a game. */
+    /** Copy one picked file into the MX launcher folder. A Stick Hubs .zip works too: its game is taken out.
+     *  Returns the game's name, or null if it isn't a game. */
     private String copyIn(Uri uri) {
         String name = displayName(uri);
-        if (name == null || !name.toLowerCase().matches(".*\\.(sl2|sl|sb3)$")) return null;
+        if (name == null) return null;
+        String low = name.toLowerCase();
+        if (low.endsWith(".zip")) {
+            String found = null;
+            try (InputStream in = getContentResolver().openInputStream(uri); ZipInputStream zip = new ZipInputStream(in)) {
+                ZipEntry e;
+                while ((e = zip.getNextEntry()) != null) {
+                    String n = new File(e.getName()).getName();
+                    if (e.isDirectory() || !n.toLowerCase().matches(".*\\.(sl2|sl|sb3)$")) continue;
+                    n = n.replaceAll("[\\\\/:*?\"<>|]", "_");
+                    try (OutputStream out = new FileOutputStream(new File(games, n))) { copy(zip, out); }
+                    if (found == null) found = n;
+                }
+            } catch (Exception ex) { return null; }
+            return found;
+        }
+        if (!low.matches(".*\\.(sl2|sl|sb3)$")) return null;
         name = name.replaceAll("[\\\\/:*?\"<>|]", "_");
         try (InputStream in = getContentResolver().openInputStream(uri);
              OutputStream out = new FileOutputStream(new File(games, name))) {
-            byte[] buf = new byte[65536];
-            int n;
-            while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+            copy(in, out);
             return name;
         } catch (Exception e) {
             return null;
         }
+    }
+
+    private static void copy(InputStream in, OutputStream out) throws java.io.IOException {
+        byte[] buf = new byte[65536];
+        int n;
+        while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
     }
 
     private void play(String name) {
@@ -197,7 +220,7 @@ public class MainActivity extends Activity {
         else if (data.getData() != null) uris.add(data.getData());
         int added = 0, skipped = 0;
         for (Uri u : uris) { if (copyIn(u) != null) added++; else skipped++; }
-        String msg = added + (added == 1 ? " game added" : " games added") + (skipped > 0 ? " (" + skipped + " weren't .sl2 games)" : "");
+        String msg = added + (added == 1 ? " game added" : " games added") + (skipped > 0 ? " (" + skipped + " weren't games)" : "");
         Toast.makeText(this, msg, Toast.LENGTH_SHORT).show();
         web.evaluateJavascript("window.refresh && refresh()", null);
     }

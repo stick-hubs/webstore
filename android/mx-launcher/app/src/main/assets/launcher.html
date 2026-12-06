@@ -42,7 +42,7 @@ h2 { margin: 6px 2px 10px; font-size: 13px; letter-spacing: .5px; color: #ffd23f
 </main>
 <div class="bottom"><button class="add" id="add">＋ Add games</button><button class="get" id="get">Get games</button></div>
 <script>
-var COVERS = [[/stick.?legions.?(ii|2)|tutorial/i, 'hero2.jpg'], [/hollow/i, 'hollow.jpg'], [/league/i, 'league.jpg'], [/chess/i, 'chess.jpg'],
+var COVERS = [[/age.?of.?heroes/i, 'ageofheroes.jpg'], [/stick.?legions.?(ii|2)|tutorial/i, 'hero2.jpg'], [/hollow/i, 'hollow.jpg'], [/league/i, 'league.jpg'], [/chess/i, 'chess.jpg'],
   [/physics/i, 'physics.jpg'], [/age.?of.?war/i, 'ageofwar.jpg'], [/sort.?it/i, 'sortit.jpg'], [/zombie/i, 'zombie2009.jpg'], [/brick.?battle/i, 'brickbattle.jpg']];
 function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 function pretty(f) { return f.replace(/\.(sl2|sl|sb3)$/i, '').replace(/_+/g, ' ').replace(/\s+V\d+(\.\d+)*$/i, '').trim(); }
@@ -54,7 +54,7 @@ function refresh() {
   var box = document.getElementById('list');
   if (!games.length) {
     box.style.display = 'block';
-    box.innerHTML = '<div class="empty"><div class="f">📁</div>No games yet.<br><br>Download a game from Stick Hubs, then tap<br><b>＋ Add games</b> and pick the <code>.sl2</code> file.<br><small>(If it downloaded as a .zip, open the zip in your Files app first.)</small></div>';
+    box.innerHTML = '<div class="empty"><div class="f">📁</div>No games yet.<br><br>Download a game from Stick Hubs, then tap<br><b>＋ Add games</b> and pick the <code>.zip</code> or <code>.sl2</code> file.</div>';
     return;
   }
   box.style.display = '';

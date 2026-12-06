@@ -57,7 +57,9 @@
   var slides = [
     { tag: 'New app', title: 'MX Launcher', text: 'All your BluePixel games in one place, played in the Flash-style MX Client.', href: '#/app/mx-launcher',
       bg: 'linear-gradient(120deg, #3a0a0e, #8a1a1e 55%, #e0463c)', art: 'img/mx-launcher.png' },
-    { tag: 'New 3D game', title: 'Brick Battle', text: 'Blue vs Red in a classic brick arena. Swords, rockets and bombs!', href: '#/game/brick-battle',
+    { tag: 'New game', title: 'Age of Heroes', text: 'A 5v5 battle arena like DotA: 10 heroes, 3 lanes, online with friends.', href: '#/game/age-of-heroes',
+      bg: 'url(/games/ageofheroes.jpg) center/cover' },
+    { tag: '3D game', title: 'Brick Battle', text: 'Blue vs Red in a classic brick arena. Swords, rockets and bombs!', href: '#/game/brick-battle',
       bg: 'url(/games/brickbattle.jpg) center 60%/cover' },
     { tag: 'Web browser', title: 'SwiftNet', text: 'A fast browser made for Stick Hubs, with an offline game Arcade.', href: '#/app/swiftnet',
       bg: 'linear-gradient(120deg, #0f2f5c, #2a6ab8 55%, #7cc0f5)', art: '/downloads/swiftnet-icon.png' },
