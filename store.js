@@ -26,6 +26,20 @@
       });
     });
   }
+
+  // keep your Web Store look up to date (you buy and wear it in the Stick Hubs Catalog)
+  if (session()) {
+    fetch(SERVER + '/xp', { headers: { authorization: 'Bearer ' + session() } }).then(function (r) { return r.ok ? r.json() : null; }).then(function (st) {
+      if (!st || typeof st.xp !== 'number') return;
+      try {
+        var old = JSON.parse(localStorage.getItem('stick-hubs-xp') || '{}') || {};
+        localStorage.setItem('stick-hubs-xp', JSON.stringify({ xp: st.xp, total: st.total, owned: st.owned, equipped: st.equipped, day: old.day || null }));
+      } catch (e) { /* private mode */ }
+      var it = st.equipped && st.equipped.storelook;
+      if (it && st.owned.indexOf(it) >= 0) document.documentElement.setAttribute('data-look', it.replace('store-', ''));
+      else document.documentElement.removeAttribute('data-look');
+    }).catch(function () {});
+  }
   var android = {};
   var items = STORE.items, games = STORE.games, community = null;
   var byId = function (id) { return items.filter(function (a) { return a.id === id; })[0]; };

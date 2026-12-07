@@ -7,6 +7,14 @@
 <meta name="description" content="The Stick Hubs Web Store: free apps and games from CloudSoft and the Stick Hubs community. SwiftNet, MX Launcher, HVS Office, Media Player, Lock in: Prayer, BluePixel and more.">
 <link rel="icon" href="img/store-icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="store.css">
+<script>
+// your Web Store look from the Stick Hubs Catalog (shared with Stick Hubs: same sign-in)
+(function () { try {
+  if (!localStorage.getItem('stick-hubs-session')) return;
+  var x = JSON.parse(localStorage.getItem('stick-hubs-xp') || 'null'), it = x && x.equipped && x.equipped.storelook;
+  if (it && x.owned.indexOf(it) >= 0) document.documentElement.setAttribute('data-look', it.replace('store-', ''));
+} catch (e) {} })();
+</script>
 </head>
 <body>
 <header class="top">
@@ -18,7 +26,7 @@
     <input id="q" type="search" placeholder="Search apps and games" aria-label="Search apps and games" autocomplete="off">
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 15 L21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
   </form>
-  <nav class="toplinks"><a class="hide-sm" href="/store-submit.html">+ Put your app here</a><a href="/">Stick Hubs</a></nav>
+  <nav class="toplinks"><a class="hide-sm" href="/catalog.html#store" title="New looks for the Web Store, bought with XP">🎨 Looks</a><a class="hide-sm" href="/store-submit.html">+ Put your app here</a><a href="/">Stick Hubs</a></nav>
 </header>
 
 <nav class="rail" aria-label="Web Store">

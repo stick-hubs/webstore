@@ -154,3 +154,55 @@ footer img { vertical-align: -4px; margin-right: 5px; border-radius: 3px; }
 .rate .sub { margin-left: 10px; }
 .reportlink { color: #b3261e; font-size: 13px; text-decoration: none; }
 .reportlink:hover { text-decoration: underline; }
+
+/* ---- Web Store looks from the Stick Hubs Catalog (bought with XP) ---- */
+/* Dark glass */
+html[data-look="dark"] { color-scheme: dark; --text: #dce6f3; --muted: #9fb0c6; --line: #2b3d57; --link: #8cc4ff; --glass: rgba(24, 34, 52, .82); }
+html[data-look="dark"] body { background: #0d1524 linear-gradient(180deg, #13284a 0, #0d1524 380px) no-repeat fixed; }
+html[data-look="dark"] .top { background: linear-gradient(180deg, #4a74ad 0%, #1d3e6e 46%, #0f2547 50%, #173565 100%); border-bottom-color: #061227; }
+html[data-look="dark"] .rail { background: rgba(14, 24, 42, .9); }
+html[data-look="dark"] .rail a:hover { background: rgba(255, 255, 255, .08); border-color: #2b3d57; }
+html[data-look="dark"] .rail a.on { background: linear-gradient(180deg, #2a4670, #1a2f50); border-color: #4a6c9c; box-shadow: none; color: #fff; }
+html[data-look="dark"] .rail a svg, html[data-look="dark"] .rail a.on svg { color: #8cc4ff; }
+html[data-look="dark"] h1, html[data-look="dark"] h2, html[data-look="dark"] h3 { color: #a9d2ff; }
+html[data-look="dark"] .tile, html[data-look="dark"] .poster, html[data-look="dark"] .card { background: linear-gradient(180deg, #1c2a42, #162236); border-color: #2b3d57; color: var(--text); }
+html[data-look="dark"] .poster img { background: #1a2638; }
+html[data-look="dark"] .note { background: #142036; border-color: #2b3d57; }
+html[data-look="dark"] .btn.light { color: #dce6f3; border-color: #3d5476; background: linear-gradient(180deg, #34496a, #24344f); }
+html[data-look="dark"] .search input { background: #0f1a2c; color: #dce6f3; border-color: #061227; }
+html[data-look="dark"] .empty { background: #142036; border-color: #2b3d57; }
+/* Luna Blue (Windows XP) */
+html[data-look="luna"] { --text: #0b2a55; --muted: #4a5f80; --line: #7f9db9; --link: #0047c2; --glass: #ffffff; --font: Tahoma, "Segoe UI", Verdana, sans-serif; }
+html[data-look="luna"] body { background: #ece9d8; }
+html[data-look="luna"] .top { background: linear-gradient(180deg, #3b8cf5 0%, #0058e6 12%, #0055e5 50%, #0047c2 88%, #003bb0 100%); border-bottom: 1px solid #00309c; border-radius: 0; }
+html[data-look="luna"] .rail { background: linear-gradient(180deg, #7ba2e7, #6375d6); border-right-color: #3d58c8; }
+html[data-look="luna"] .rail a { color: #fff; }
+html[data-look="luna"] .rail a svg { color: #fff; }
+html[data-look="luna"] .rail a:hover { background: rgba(255, 255, 255, .2); border-color: transparent; }
+html[data-look="luna"] .rail a.on { background: #fff; border-color: #fff; color: #0b2a55; box-shadow: none; }
+html[data-look="luna"] .rail a.on svg { color: #0047c2; }
+html[data-look="luna"] h1, html[data-look="luna"] h2, html[data-look="luna"] h3 { color: #0b3d91; font-family: Tahoma, sans-serif; }
+html[data-look="luna"] .tile, html[data-look="luna"] .poster, html[data-look="luna"] .card { background: #fff; border-color: #7f9db9; border-radius: 3px; box-shadow: none; backdrop-filter: none; }
+html[data-look="luna"] .btn { border-radius: 3px; border-color: #003c74; background: linear-gradient(180deg, #fff, #ece9d8 85%, #d6d0bd); color: #000; text-shadow: none; }
+html[data-look="luna"] .btn.green { border-color: #2f6a1e; background: linear-gradient(180deg, #8ed46f, #3c9a2b); color: #fff; }
+/* Classic (Windows 98) */
+html[data-look="classic"] { --text: #000; --muted: #3a3a3a; --line: #808080; --link: #000080; --glass: #c0c0c0; --font: Tahoma, "MS Sans Serif", Arial, sans-serif; }
+html[data-look="classic"] body { background: #008080; }
+html[data-look="classic"] .top { background: linear-gradient(90deg, #000080, #1084d0); border-bottom: 2px solid #808080; box-shadow: none; }
+html[data-look="classic"] .search input { border-radius: 0; border: 2px inset #c0c0c0; background: #fff; box-shadow: none; }
+html[data-look="classic"] .toplinks a { border-radius: 0; color: #000; background: #c0c0c0; border: 2px outset #fff; }
+html[data-look="classic"] .rail { background: #c0c0c0; border-right: 2px outset #fff; }
+html[data-look="classic"] .rail a { border-radius: 0; color: #000; }
+html[data-look="classic"] .rail a svg, html[data-look="classic"] .rail a.on svg { color: #000080; }
+html[data-look="classic"] .rail a.on { background: #fff; border: 2px inset #c0c0c0; box-shadow: none; }
+html[data-look="classic"] h1, html[data-look="classic"] h2, html[data-look="classic"] h3 { color: #fff; }
+html[data-look="classic"] .card h1, html[data-look="classic"] .card h2, html[data-look="classic"] .card h3 { color: #000080; }
+html[data-look="classic"] .sub, html[data-look="classic"] .row-head a, html[data-look="classic"] footer { color: #fff; }
+html[data-look="classic"] .tile, html[data-look="classic"] .poster, html[data-look="classic"] .card, html[data-look="classic"] .hero, html[data-look="classic"] .shots img { border-radius: 0; background: #c0c0c0; border: 2px outset #fff; box-shadow: none; backdrop-filter: none; }
+html[data-look="classic"] .btn { border-radius: 0; color: #000; text-shadow: none; background: #c0c0c0; border: 2px outset #fff; box-shadow: none; }
+html[data-look="classic"] .note, html[data-look="classic"] .empty { background: #fff; border: 1px solid #808080; border-radius: 0; }
+@media (max-width: 640px) {
+  html[data-look="dark"] .rail { background: rgba(14, 24, 42, .97); }
+  html[data-look="luna"] .rail { background: linear-gradient(180deg, #3b8cf5, #0047c2); }
+}
+html[data-look] .slide h1 { color: #fff; }
