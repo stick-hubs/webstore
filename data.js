@@ -94,11 +94,11 @@ var STORE = {
       id: 'bluepixel', kind: 'web', name: 'BluePixel', category: 'Game maker', publisher: 'CloudSoft', version: '1.5.1', date: '2026',
       iconSvg: '<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#2a6ab8"/><path d="M26 12 h12 M28 12 v14 L16 48 a3.5 3.5 0 0 0 3 5 h26 a3.5 3.5 0 0 0 3-5 L36 26 V12" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M21 40 h22" stroke="#ffcf3f" stroke-width="4" stroke-linecap="round"/></svg>',
       color: '#2a6ab8',
-      tagline: 'Make your own games with blocks or Latin Script code, in 2D and 3D.',
-      desc: 'Make your own games with blocks or text code. Physics, ragdolls, effects, online multiplayer, the Stickman battle pack, Latin Script 2D and 3D, and Publish to share your game on the Game Hub.',
+      tagline: 'Make your own games with blocks or Helvetic Script code, in 2D and 3D.',
+      desc: 'Make your own games with blocks or text code. Physics, ragdolls, effects, online multiplayer, the Stickman battle pack, Helvetic Script 2D and 3D, and Publish to share your game on the Game Hub.',
       features: [
-        'Blocks or Latin Script: start with blocks, then write real code when you\'re ready.',
-        'Latin Script 3D: make 3D games in the classic 2006 brick style.',
+        'Blocks or Helvetic Script: start with blocks, then write real code when you\'re ready.',
+        'Helvetic Script 3D: make 3D games in the classic 2006 brick style.',
         'Physics, ragdolls, effects and online multiplayer.',
         'Save your game as a .sl2 file and play it in MX Launcher or SwiftNet.',
         'Publish to share your game on the Game Hub.'
@@ -109,13 +109,13 @@ var STORE = {
       whatsnew: 'Green Run button and square game screens.'
     },
     {
-      id: 'latin-script', kind: 'web', name: 'Latin Script', category: 'Coding', publisher: 'CloudSoft', version: '3D', date: '2026',
+      id: 'latin-script', kind: 'web', name: 'Helvetic Script', category: 'Coding', publisher: 'CloudSoft', version: '3D', date: '2026',
       iconSvg: '<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#6a3fb8"/><path d="M22 20 L12 32 L22 44 M42 20 L52 32 L42 44" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M35 16 L29 48" stroke="#ffcf3f" stroke-width="5" stroke-linecap="round"/></svg>',
       color: '#6a3fb8',
       tagline: 'A friendlier JavaScript for making 2D and 3D games.',
-      desc: 'Latin Script is a better JavaScript: types catch mistakes before your code runs, errors are friendly, and it makes 2D and 3D games right in your browser.',
+      desc: 'Helvetic Script is a better JavaScript: types catch mistakes before your code runs, errors are friendly, and it makes 2D and 3D games right in your browser.',
       features: ['Types catch mistakes early, with friendly errors and tips.', '2D games and 3D games in the classic brick style.', 'Save your game as a .sl2 file.'],
-      shots: [], open: '/latin.html', more: '/latin-docs.html'
+      shots: [], open: '/helvetic.html', more: '/helvetic-docs.html'
     },
     {
       id: 'swiss', kind: 'web', name: 'Swiss', category: 'Search', publisher: 'CloudSoft', version: 'Web', date: '2026',
