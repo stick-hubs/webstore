@@ -1,8 +1,8 @@
 {
  "windows": {
   "name": "MX-Launcher-windows.exe",
-  "size": 110708827,
-  "sha256": "afad47773e35f71c65c91b52e234ae5bbec2f688004d9ce174ec24c57a1e7872",
+  "size": 110710572,
+  "sha256": "77cb4dbe92f74b05d4ab9a09a6b6c25f34b833a51f5f9bd6cab7dfd0ca9c4817",
   "parts": [
    "MX-Launcher-windows.exe.part1",
    "MX-Launcher-windows.exe.part2",
@@ -12,8 +12,8 @@
  },
  "mac-arm64": {
   "name": "MX-Launcher-mac-arm64.zip",
-  "size": 119003971,
-  "sha256": "9df05000826dcad98ca9a4c3f4a02586fcfbbff508988acd1dec882e3b49ce2a",
+  "size": 119007057,
+  "sha256": "3803ce1ea9eb55502feeb699c21a9debf181f582abc98bdb39525373c6c2b922",
   "parts": [
    "MX-Launcher-mac-arm64.zip.part1",
    "MX-Launcher-mac-arm64.zip.part2",

@@ -17,7 +17,7 @@ var STORE = {
         'Works without the internet (signing in and XP need it).'
       ],
       shots: ['img/mx-shot-1.jpg', 'img/mx-shot-2.jpg'],
-      download: { app: 'mx-launcher', windows: 110708827, 'mac-arm64': 119003971 },
+      download: { app: 'mx-launcher', windows: 110710572, 'mac-arm64': 119007057 },
       whatsnew: 'Version 1.1: sign in with your Stick Hubs account when MX opens (tick Remember me to stay signed in). Win games for XP and spend it in the Stick Hubs Catalog. Also plays Age of Heroes with online rooms for up to 10 players.'
     },
     {
