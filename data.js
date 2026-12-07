@@ -124,7 +124,7 @@ var STORE = {
       tagline: 'A calm, simple search engine inside Stick Hubs.',
       desc: 'A calm, simple search engine right inside Stick Hubs, for everyone. Big clear text and no clutter. It has its own robot, SwissBot, that reads safe websites every day, plus quick answers for weather, maps, word meanings, books and sums.',
       features: ['Big clear text and no clutter.', 'SwissBot reads safe websites every day.', 'Quick answers for weather, maps, word meanings, books and sums.'],
-      shots: [], open: '/swiss.html'
+      shots: [], open: '/swiss/'
     }
   ],
   games: [

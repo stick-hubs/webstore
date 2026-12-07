@@ -62,7 +62,7 @@ public class BrowserActivity extends Activity {
             {"Google", "https://www.google.com/search?q=%s"},
             {"Bing", "https://www.bing.com/search?q=%s"},
             {"DuckDuckGo", "https://duckduckgo.com/?q=%s"},
-            {"Swiss (Stick Hubs)", "https://stick-hubs.github.io/swiss.html?q=%s"}
+            {"Swiss (Stick Hubs)", "https://stick-hubs.github.io/swiss/?q=%s"}
     };
     private static final int FILE_PICK = 11;
 
