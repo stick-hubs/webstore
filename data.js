@@ -3,7 +3,7 @@ var STORE = {
   site: 'https://stick-hubs.github.io/',
   items: [
     {
-      id: 'mx-launcher', kind: 'app', name: 'MX Launcher', category: 'Games', publisher: 'CloudSoft', version: '1.0.1', isNew: true, date: '6 Dec 2026',
+      id: 'mx-launcher', kind: 'app', name: 'MX Launcher', category: 'Games', publisher: 'CloudSoft', version: '1.1.0', isNew: true, date: '7 Dec 2026',
       icon: 'img/mx-launcher.png', color: '#b3141b',
       tagline: 'All your BluePixel games in one place, played in the MX Client.',
       desc: 'MX Launcher keeps your BluePixel games together. Put your .sl2 games in the MX launcher folder (MX Launcher makes it for you), pick one and press Play MX games. It opens in the MX Client, a game player in the style of the old Flash Player: the game in the middle with black on both sides.',
@@ -13,11 +13,12 @@ var STORE = {
         'MX Client: File, View, Control and Help menus with Play, Restart, Pause, Mute sound and Full screen.',
         'Plays 2D and 3D games, including Brick Battle, Stick Legions II, Hollow Manor and Stick Physics.',
         'Sharp, high quality picture and square screens, like Stick War and Stick Empires.',
-        'Works without the internet.'
+        'Sign in with your Stick Hubs account, like Steam: win a game for +5 XP, come back each day for +1 XP. Spend XP in the Catalog on new looks, like a blue or black MX Launcher.',
+        'Works without the internet (signing in and XP need it).'
       ],
       shots: ['img/mx-shot-1.jpg', 'img/mx-shot-2.jpg'],
-      download: { app: 'mx-launcher', windows: 110705993, 'mac-arm64': 118998894 },
-      whatsnew: 'Version 1.0.1: plays Age of Heroes, with online rooms for up to 10 players.'
+      download: { app: 'mx-launcher', windows: 110708827, 'mac-arm64': 119003971 },
+      whatsnew: 'Version 1.1: sign in with your Stick Hubs account when MX opens (tick Remember me to stay signed in). Win games for XP and spend it in the Stick Hubs Catalog. Also plays Age of Heroes with online rooms for up to 10 players.'
     },
     {
       id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'CloudSoft', version: '1.2', isNew: true, date: '2026',
