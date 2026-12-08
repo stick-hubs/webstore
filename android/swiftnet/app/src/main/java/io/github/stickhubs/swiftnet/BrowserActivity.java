@@ -452,7 +452,7 @@ public class BrowserActivity extends Activity {
                 case 12: showSettings(); break;
                 case 13:
                     new AlertDialog.Builder(this).setTitle("SwiftNet 1.2 for Android")
-                            .setMessage("A fast web browser made for Stick Hubs by CloudSoft, with an offline Arcade for BluePixel games and an ad blocker (" + adsBlocked + " ads blocked so far).\n\nOnly download SwiftNet from Stick Hubs: that's the safe version.")
+                            .setMessage("A fast web browser made for Stick Hubs by Helvetic Software, with an offline Arcade for BluePixel games and an ad blocker (" + adsBlocked + " ads blocked so far).\n\nOnly download SwiftNet from Stick Hubs: that's the safe version.")
                             .setPositiveButton("OK", null).show();
                     break;
             }

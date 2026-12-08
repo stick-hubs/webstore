@@ -89,7 +89,7 @@
         return '<a class="slide' + (i ? '' : ' on') + '" href="' + s.href + '" style="background:' + s.bg + '">' + (s.art ? '<img class="art" src="' + s.art + '" alt="">' : '') +
           '<div class="in"><span class="tag">' + s.tag + '</span><h1>' + s.title + '</h1><p>' + s.text + '</p><span class="btn">See more</span></div></a>';
       }).join('') + '<div class="dots">' + slides.map(function (s, i) { return '<button data-i="' + i + '"' + (i ? '' : ' class="on"') + ' aria-label="Slide ' + (i + 1) + '"></button>'; }).join('') + '</div></div>' +
-      row('Apps from CloudSoft', '#/apps', '<div class="tiles">' + apps.map(tile).join('') + '</div>') +
+      row('Apps from Helvetic Software', '#/apps', '<div class="tiles">' + apps.map(tile).join('') + '</div>') +
       row('Top free games', '#/games', '<div class="posters">' + games.slice(0, 5).map(poster).join('') + '</div>') +
       row('Open in your browser', '#/web', '<div class="tiles">' + web.map(tile).join('') + '</div>') +
       row('From the community', '#/community', '<div id="comm" class="tiles"><div class="empty">Loading…</div></div>');
@@ -129,7 +129,7 @@
       '<div class="note"><b>Windows:</b> no install needed, just open it. If Windows says it protected your PC, click <b>More info</b>, then <b>Run anyway</b>.<br>' +
       '<b>Mac:</b> unzip, drag ' + esc(a.name) + ' to Applications, then right-click it and choose <b>Open</b> the first time.' + (a.note ? '<br>' + esc(a.note) : '') + '</div>' +
       (android[a.id] ? '<div class="note"><b>Android:</b> open the downloaded .apk. Your phone asks to allow installing apps from your browser: tap <b>Settings</b>, turn on <b>Allow</b>, then go back and tap <b>Install</b>. ' +
-        'To update, remove the old version first.<br><b>Only download CloudSoft apps here on Stick Hubs: this is the safe version.</b> Copies from other websites could be changed.' +
+        'To update, remove the old version first.<br><b>Only download Helvetic Software apps here on Stick Hubs: this is the safe version.</b> Copies from other websites could be changed.' +
         '<br><small>SHA-256: ' + esc(android[a.id].sha256) + '</small></div>' : '');
     main.innerHTML = '<a class="back" href="#/">‹ Back</a><div class="app-top"><div class="card side-card">' + icon(a) + '<h1>' + esc(a.name) + '</h1>' +
       '<span class="pub">' + esc(a.publisher) + '</span><span class="sub">' + esc(a.category) + ' · Free</span>' +
@@ -150,7 +150,7 @@
       g.threeD ? 'A 3D game. Unzip it and open the .sl2 file in <a href="#/app/mx-launcher">MX Launcher</a>, or in <a href="/lab/">BluePixel</a>.' :
       'Unzip it and open the .sl2 file in <a href="#/app/mx-launcher">MX Launcher</a>, <a href="#/app/swiftnet">SwiftNet</a> or <a href="/lab/">BluePixel</a>. The zip has a guide inside.';
     main.innerHTML = '<a class="back" href="#/games">‹ Games</a><div class="app-top"><div class="card side-card"><img src="' + esc(g.cover) + '" alt="" style="border-radius:8px;aspect-ratio:1/1;object-fit:cover;width:100%">' +
-      '<h1>' + esc(g.name) + '</h1><span class="pub">CloudSoft · Stick Hubs</span><span class="sub">' + esc(g.category) + ' · Free</span>' +
+      '<h1>' + esc(g.name) + '</h1><span class="pub">Helvetic Software · Stick Hubs</span><span class="sub">' + esc(g.category) + ' · Free</span>' +
       '<div class="gets"><a class="btn green big" href="' + esc(g.zip) + '" download>Download .zip</a></div><div class="note">' + how + '</div></div>' +
       '<div><div class="card section" style="margin-top:0"><h2>Description</h2><p>' + esc(g.desc) + '</p></div>' +
       '<div class="card section"><h2>More games</h2><div class="posters">' + games.filter(function (x) { return x !== g; }).slice(0, 4).map(poster).join('') + '</div></div></div></div>';
@@ -169,7 +169,7 @@
       main.innerHTML = '<a class="back" href="#/community">‹ Community</a><div class="app-top"><div class="card side-card"><img class="ic" src="' + esc(c.icon) + '" alt="">' +
         '<h1>' + esc(c.name) + '</h1><a class="pub" href="/profile.html?u=' + encodeURIComponent(c.owner) + '">by @' + esc(c.owner) + '</a>' +
         '<span class="sub">' + esc((c.platforms || []).map(function (p) { return PLAT[p] || p; }).join(' · ')) + '</span><div class="gets">' + btns + '</div>' +
-        '<div class="note">Made by @' + esc(c.owner) + ', not by Stick Hubs or CloudSoft. The owner checked it, but ask a grown-up before you install programs.</div></div>' +
+        '<div class="note">Made by @' + esc(c.owner) + ', not by Stick Hubs or Helvetic Software. The owner checked it, but ask a grown-up before you install programs.</div></div>' +
         '<div>' + (c.shots && c.shots.length ? '<div class="card section" style="margin-top:0"><h2>Screenshots</h2><div class="shots">' + c.shots.map(function (s) { return '<img src="' + esc(s) + '" alt="Screenshot">'; }).join('') + '</div></div>' : '') +
         '<div class="card section"' + (c.shots && c.shots.length ? '' : ' style="margin-top:0"') + '><h2>Description</h2>' + (c.tagline ? '<p><b>' + esc(c.tagline) + '</b></p>' : '') +
         '<p>' + esc(c.description).replace(/\n/g, '<br>') + '</p></div>' +
@@ -196,7 +196,7 @@
       });
       main.querySelectorAll('.cget').forEach(function (b) {
         b.addEventListener('click', function (e) {
-          if (!confirm('This app is made by @' + c.owner + ', not by Stick Hubs or CloudSoft. Only download things you trust, and ask a grown-up if you\'re not sure. Continue?')) e.preventDefault();
+          if (!confirm('This app is made by @' + c.owner + ', not by Stick Hubs or Helvetic Software. Only download things you trust, and ask a grown-up if you\'re not sure. Continue?')) e.preventDefault();
         });
       });
     });
@@ -234,7 +234,7 @@
     document.title = 'Web Store · Stick Hubs';
     document.querySelectorAll('.rail a').forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-page') === page || (page === 'app' && a.getAttribute('data-page') === 'apps') || (page === 'game' && a.getAttribute('data-page') === 'games')); });
     if (page === 'home') home();
-    else if (page === 'apps') listPage('Apps', 'Free programs from CloudSoft for Windows and Mac.', '<div class="tiles">' + items.filter(function (a) { return a.kind === 'app'; }).map(tile).join('') + '</div>');
+    else if (page === 'apps') listPage('Apps', 'Free programs from Helvetic Software for Windows and Mac.', '<div class="tiles">' + items.filter(function (a) { return a.kind === 'app'; }).map(tile).join('') + '</div>');
     else if (page === 'games') listPage('Games', 'Free Stick Hubs games. Each one downloads as a .zip with a guide inside.', '<div class="posters">' + games.map(poster).join('') + '</div>');
     else if (page === 'web') listPage('Web apps', 'Nothing to download: these open right in your browser.', '<div class="tiles">' + items.filter(function (a) { return a.kind === 'web'; }).map(tile).join('') + '</div>');
     else if (page === 'community' && parts[1]) communityPage(parts.slice(1).join('/'));

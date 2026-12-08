@@ -3,7 +3,7 @@ var STORE = {
   site: 'https://stick-hubs.github.io/',
   items: [
     {
-      id: 'mx-launcher', kind: 'app', name: 'MX Launcher', category: 'Games', publisher: 'CloudSoft', version: '1.1.0', isNew: true, date: '7 Dec 2026',
+      id: 'mx-launcher', kind: 'app', name: 'MX Launcher', category: 'Games', publisher: 'Helvetic Software', version: '1.1.0', isNew: true, date: '7 Dec 2026',
       icon: 'img/mx-launcher.png', color: '#b3141b',
       tagline: 'All your BluePixel games in one place, played in the MX Client.',
       desc: 'MX Launcher keeps your BluePixel games together. Put your .sl2 games in the MX launcher folder (MX Launcher makes it for you), pick one and press Play MX games. It opens in the MX Client, a game player in the style of the old Flash Player: the game in the middle with black on both sides.',
@@ -21,7 +21,7 @@ var STORE = {
       whatsnew: 'Version 1.1: sign in with your Stick Hubs account when MX opens (tick Remember me to stay signed in). Win games for XP and spend it in the Stick Hubs Catalog. Also plays Age of Heroes with online rooms for up to 10 players.'
     },
     {
-      id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'CloudSoft', version: '1.2', isNew: true, date: '2026',
+      id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'Helvetic Software', version: '1.2', isNew: true, date: '2026',
       icon: '/downloads/swiftnet-icon.png', color: '#2a6ab8',
       tagline: 'A fast web browser made for Stick Hubs, with an offline game Arcade.',
       desc: 'A fast web browser built on Chromium, the same engine as Chrome, made for Stick Hubs. It has tabs, bookmarks, history, downloads, find on page and zoom, plus things only SwiftNet can do.',
@@ -41,7 +41,7 @@ var STORE = {
       whatsnew: 'Version 1.2: a File Explorer style ribbon with Home, View and Tools tabs and Windows 7 style icons. The blue File tab opens your settings: look, search engine, ad blocker and bookmarks bar.'
     },
     {
-      id: 'hvs-office', kind: 'app', name: 'HVS Office', category: 'Productivity', publisher: 'CloudSoft', version: '1.0', date: '2026',
+      id: 'hvs-office', kind: 'app', name: 'HVS Office', category: 'Productivity', publisher: 'Helvetic Software', version: '1.0', date: '2026',
       icon: '/downloads/hvs-office-icon.png', color: '#2f7d32',
       tagline: 'Writer, Calc and Slides in the classic 2010 ribbon style.',
       desc: 'Three office programs in the classic 2010 ribbon style: HVS Writer for documents, HVS Calc for spreadsheets and HVS Slides for presentations.',
@@ -57,7 +57,7 @@ var STORE = {
       whatsnew: 'First version.'
     },
     {
-      id: 'media-player', kind: 'app', name: 'Media Player', category: 'Music and video', publisher: 'CloudSoft', version: '1.0', date: '2026',
+      id: 'media-player', kind: 'app', name: 'Media Player', category: 'Music and video', publisher: 'Helvetic Software', version: '1.0', date: '2026',
       icon: '/downloads/media-player-icon.png', color: '#1d5fa8',
       tagline: 'A classic glossy music and video player for your own files.',
       desc: 'A classic-style music and video player with a glossy blue look, made for the songs and videos on your computer.',
@@ -73,7 +73,7 @@ var STORE = {
       whatsnew: 'First version.'
     },
     {
-      id: 'lock-in-prayer', kind: 'app', name: 'Lock in: Prayer', category: 'Lifestyle', publisher: 'CloudSoft', version: '1.0', date: '2026',
+      id: 'lock-in-prayer', kind: 'app', name: 'Lock in: Prayer', category: 'Lifestyle', publisher: 'Helvetic Software', version: '1.0', date: '2026',
       icon: '/downloads/lock-in-prayer-icon.png', color: '#0f7a5c',
       tagline: 'Never skip a prayer: it locks your computer until you pray.',
       desc: 'When it\'s time for Subuh, Dzuhur, Ashar, Maghrib or Isya, Lock in: Prayer locks your computer. Put your laptop or webcam at the side of your prayer mat and pray: the camera sees you berdiri, ruku\', sujud and duduk, counts your rakaat, and unlocks when you finish.',
@@ -91,7 +91,7 @@ var STORE = {
       whatsnew: 'First version.'
     },
     {
-      id: 'bluepixel', kind: 'web', name: 'BluePixel', category: 'Game maker', publisher: 'CloudSoft', version: '1.5.1', date: '2026',
+      id: 'bluepixel', kind: 'web', name: 'BluePixel', category: 'Game maker', publisher: 'Helvetic Software', version: '1.5.1', date: '2026',
       iconSvg: '<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#2a6ab8"/><path d="M26 12 h12 M28 12 v14 L16 48 a3.5 3.5 0 0 0 3 5 h26 a3.5 3.5 0 0 0 3-5 L36 26 V12" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M21 40 h22" stroke="#ffcf3f" stroke-width="4" stroke-linecap="round"/></svg>',
       color: '#2a6ab8',
       tagline: 'Make your own games with blocks or Helvetic Script code, in 2D and 3D.',
@@ -109,7 +109,7 @@ var STORE = {
       whatsnew: 'Green Run button and square game screens.'
     },
     {
-      id: 'latin-script', kind: 'web', name: 'Helvetic Script', category: 'Coding', publisher: 'CloudSoft', version: '3D', date: '2026',
+      id: 'latin-script', kind: 'web', name: 'Helvetic Script', category: 'Coding', publisher: 'Helvetic Software', version: '3D', date: '2026',
       iconSvg: '<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#6a3fb8"/><path d="M22 20 L12 32 L22 44 M42 20 L52 32 L42 44" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M35 16 L29 48" stroke="#ffcf3f" stroke-width="5" stroke-linecap="round"/></svg>',
       color: '#6a3fb8',
       tagline: 'A friendlier JavaScript for making 2D and 3D games.',
@@ -118,7 +118,7 @@ var STORE = {
       shots: [], open: '/helvetic.html', more: '/helvetic-docs.html'
     },
     {
-      id: 'swiss', kind: 'web', name: 'Swiss', category: 'Search', publisher: 'CloudSoft', version: 'Web', date: '2026',
+      id: 'swiss', kind: 'web', name: 'Swiss', category: 'Search', publisher: 'Helvetic Software', version: 'Web', date: '2026',
       iconSvg: '<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#3f86c9"/><circle cx="28" cy="28" r="12" fill="none" stroke="#fff" stroke-width="5"/><path d="M37 37 L50 50" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>',
       color: '#3f86c9',
       tagline: 'A calm, simple search engine inside Stick Hubs.',
