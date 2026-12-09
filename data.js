@@ -125,6 +125,22 @@ var STORE = {
       desc: 'A calm, simple search engine right inside Stick Hubs, for everyone. Big clear text and no clutter. It has its own robot, SwissBot, that reads safe websites every day, plus quick answers for weather, maps, word meanings, books and sums.',
       features: ['Big clear text and no clutter.', 'SwissBot reads safe websites every day.', 'Quick answers for weather, maps, word meanings, books and sums.'],
       shots: [], open: '/swiss/'
+    },
+    {
+      id: 'spelling-bee', kind: 'web', name: 'Spelling Bee', category: 'Education', publisher: 'Helvetic Software', version: '1.0', isNew: true, date: '9 Dec 2026',
+      iconSvg: '<svg viewBox="0 0 64 64">        <defs>          <radialGradient id="sbhx" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#fff7c4"/><stop offset=".6" stop-color="#ffd34d"/><stop offset="1" stop-color="#e09c00"/></radialGradient>          <linearGradient id="sbbd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe680"/><stop offset="1" stop-color="#f0a800"/></linearGradient>          <linearGradient id="sbwg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#bfe3ff" stop-opacity=".75"/></linearGradient>          <linearGradient id="sbsh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>        </defs>        <path d="M32 3 L57 17.5 V46.5 L32 61 L7 46.5 V17.5 Z" fill="url(#sbhx)" stroke="#a87400" stroke-width="2.2" stroke-linejoin="round"/>        <path d="M32 6 L54 19 V28 C40 22 24 22 10 28 V19 Z" fill="url(#sbsh)"/>        <ellipse cx="24" cy="25" rx="8" ry="6" fill="url(#sbwg)" stroke="#5b8fc4" stroke-width="1.2" transform="rotate(-25 24 25)"/>        <ellipse cx="38" cy="23" rx="8" ry="6" fill="url(#sbwg)" stroke="#5b8fc4" stroke-width="1.2" transform="rotate(20 38 23)"/>        <ellipse cx="31" cy="37" rx="13" ry="10" fill="url(#sbbd)" stroke="#5a3a00" stroke-width="1.8"/>        <path d="M26 28.5 C24 33 24 41 26 45.5 M33 27.5 C31 32 31 42 33 47" stroke="#3a2600" stroke-width="3.4" fill="none" stroke-linecap="round"/>        <circle cx="43" cy="35" r="5.2" fill="#3a2600"/>        <circle cx="44.6" cy="33.6" r="1.4" fill="#fff"/>        <path d="M45 30 C47 25 50 24 51 24 M42 30 C43 25 45 23 46 23" stroke="#3a2600" stroke-width="1.4" fill="none" stroke-linecap="round"/>        <path d="M18 37 L14 38 L18 39.5 Z" fill="#3a2600"/>        <ellipse cx="29" cy="32" rx="7" ry="2.2" fill="#fff" opacity=".55"/>      </svg>',
+      color: '#f4b400',
+      tagline: 'Hear the word, spell it, and practise for your next spelling contest.',
+      desc: 'Practise for a spelling bee like the real thing. Press the big yellow button to hear the word, then type how it is spelled. You can ask for the meaning, a sentence or the part of speech, just like at a real contest.',
+      features: [
+        'Practice: 10 words from Easy, Medium, Hard or Champion level.',
+        'Contest: the words get harder and harder, and three mistakes means you are out. Win for +5 XP on Stick Hubs.',
+        'My words: type or paste the word list from your school contest and practise it.',
+        'Say it slowly, Meaning, Sentence and Part of speech buttons, with an American or British voice.',
+        'Shows every mistake letter by letter, then lets you practise just your mistakes.'
+      ],
+      shots: [], open: '/spelling-bee/',
+      whatsnew: 'New! 120 words from easy to champion level.'
     }
   ],
   games: [
