@@ -137,10 +137,12 @@ var STORE = {
         'Contest: the words get harder and harder, and three mistakes means you are out. Win for +5 XP on Stick Hubs.',
         'My words: type or paste the word list from your school contest and practise it.',
         'Say it slowly, Meaning, Sentence and Part of speech buttons, with an American or British voice.',
-        'Shows every mistake letter by letter, then lets you practise just your mistakes.'
+        'Shows every mistake letter by letter, then lets you practise just your mistakes.',
+        'Sound it out: write a word the way it sounds, like "seezer", and it finds the real word (Caesar) and shows the tricky letters.',
+        'Read with me: tap any word to hear it, or hear it all while each word lights up. Words that might be spelled wrong get a wavy line.'
       ],
       shots: [], open: '/spelling-bee/',
-      whatsnew: 'New! 120 words from easy to champion level.'
+      whatsnew: 'New: Sound it out and Read with me, for learning to write and read.'
     }
   ],
   games: [
