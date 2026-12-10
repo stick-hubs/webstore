@@ -128,15 +128,6 @@ var STORE = {
       whatsnew: 'Green Run button and square game screens.'
     },
     {
-      id: 'latin-script', kind: 'web', name: 'Helvetic Script', category: 'Coding', publisher: 'Helvetic Software', version: '3D', date: '2026',
-      iconSvg: '<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#6a3fb8"/><path d="M22 20 L12 32 L22 44 M42 20 L52 32 L42 44" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M35 16 L29 48" stroke="#ffcf3f" stroke-width="5" stroke-linecap="round"/></svg>',
-      color: '#6a3fb8',
-      tagline: 'A friendlier JavaScript for making 2D and 3D games.',
-      desc: 'Helvetic Script is a better JavaScript: types catch mistakes before your code runs, errors are friendly, and it makes 2D and 3D games right in your browser.',
-      features: ['Types catch mistakes early, with friendly errors and tips.', '2D games and 3D games in the classic brick style.', 'Save your game as a .sl2 file.'],
-      shots: [], open: '/helvetic.html', more: '/helvetic-docs.html'
-    },
-    {
       id: 'swiss', kind: 'web', name: 'Swiss', category: 'Search', publisher: 'Helvetic Software', version: 'Web', date: '2026',
       iconSvg: '<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#3f86c9"/><circle cx="28" cy="28" r="12" fill="none" stroke="#fff" stroke-width="5"/><path d="M37 37 L50 50" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>',
       color: '#3f86c9',
