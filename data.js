@@ -3,6 +3,25 @@ var STORE = {
   site: 'https://stick-hubs.github.io/',
   items: [
     {
+      id: 'helvetic', kind: 'app', name: 'Helvetic Script', category: 'Developer tools', publisher: 'Helvetic Software', version: '1.0.0', isNew: true, date: '10 Dec 2026',
+      icon: 'img/helvetic.png', color: '#3a2a4a',
+      tagline: 'Write and run Helvetic Script on your own computer, like Python.',
+      desc: 'Helvetic Script is the Stick Hubs language. This app lets you use it outside BluePixel, the way Python works: open the Helvetic editor, write a program and press Run, or type "helvetic game.hel" in the Command Prompt. Mistakes are found before your code runs, with tips that explain how to fix them. The app runs only on your computer: it is not a website. Making games with sprites still happens in BluePixel.',
+      features: [
+        'Helvetic editor: line numbers, Run (F5), Stop, and the output below your code.',
+        'Red line numbers show mistakes while you type, with a tip for each one.',
+        'ask("Your name?") waits for an answer, so you can make quizzes and text games.',
+        'Command Prompt: helvetic game.hel runs a program, helvetic check game.hel looks for mistakes.',
+        'Press Install in the editor to add it to the Start menu and open .hel files with a double-click.',
+        'Examples to start with: Hello, Types, Functions, Classes and Guess the number.',
+        'Works without the internet.'
+      ],
+      shots: ['img/helvetic-shot-1.jpg', 'img/helvetic-shot-2.jpg'],
+      download: { app: 'helvetic', windows: 87453696 },
+      windowsOnly: true,
+      note: 'Open helvetic.exe, then press Install at the top right of the editor to add it to your Start menu.'
+    },
+    {
       id: 'mx-launcher', kind: 'app', name: 'MX Launcher', category: 'Games', publisher: 'Helvetic Software', version: '1.1.0', isNew: true, date: '7 Dec 2026',
       icon: 'img/mx-launcher.png', color: '#b3141b',
       tagline: 'All your BluePixel games in one place, played in the MX Client.',

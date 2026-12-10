@@ -113,6 +113,7 @@
     var d = a.download, mac = { key: 'mac-arm64', label: 'Mac (Apple chip)' }, win = { key: 'windows', label: 'Windows' };
     var order = MY === 'mac' ? [mac, win] : [win, mac];
     var apk = android[a.id];
+    order = order.filter(function (p) { return d[p.key]; });
     var btns = order.map(function (p, i) {
       return '<a class="btn ' + (i === 0 && MY !== 'phone' ? 'green big' : 'light') + '" href="download.html?app=' + d.app + '&file=' + p.key + '">Get for ' + p.label + ' <small>' + mb(d[p.key]) + '</small></a>';
     });
@@ -120,14 +121,14 @@
       var ab = '<a class="btn ' + (MY === 'phone' ? 'green big' : 'light') + '" href="downloads/android/' + apk.name + '" download>Get for Android <small>' + (apk.size / 1048576).toFixed(1) + ' MB</small></a>';
       if (MY === 'phone') btns.unshift(ab); else btns.push(ab);
     }
-    return btns.join('') + '<span class="sub">Mac (Intel): coming later</span>';
+    return btns.join('') + '<span class="sub">' + (a.windowsOnly ? 'Windows only' : 'Mac (Intel): coming later') + '</span>';
   }
   function appPage(a) {
     if (!a) return notFound();
     document.title = a.name + ' · Stick Hubs Web Store';
     var help = a.kind === 'web' ? '' :
       '<div class="note"><b>Windows:</b> no install needed, just open it. If Windows says it protected your PC, click <b>More info</b>, then <b>Run anyway</b>.<br>' +
-      '<b>Mac:</b> unzip, drag ' + esc(a.name) + ' to Applications, then right-click it and choose <b>Open</b> the first time.' + (a.note ? '<br>' + esc(a.note) : '') + '</div>' +
+      (a.windowsOnly ? '' : '<b>Mac:</b> unzip, drag ' + esc(a.name) + ' to Applications, then right-click it and choose <b>Open</b> the first time.') + (a.note ? (a.windowsOnly ? '' : '<br>') + esc(a.note) : '') + '</div>' +
       (android[a.id] ? '<div class="note"><b>Android:</b> open the downloaded .apk. Your phone asks to allow installing apps from your browser: tap <b>Settings</b>, turn on <b>Allow</b>, then go back and tap <b>Install</b>. ' +
         'To update, remove the old version first.<br><b>Only download Helvetic Software apps here on Stick Hubs: this is the safe version.</b> Copies from other websites could be changed.' +
         '<br><small>SHA-256: ' + esc(android[a.id].sha256) + '</small></div>' : '');
@@ -140,7 +141,7 @@
       (a.whatsnew ? '<div class="card section"><h2>What\'s new</h2><p>' + esc(a.whatsnew) + '</p></div>' : '') +
       '<div class="card section"><h2>Additional information</h2><div class="info">' +
       '<div><b>Published by</b>' + esc(a.publisher) + '</div><div><b>Version</b>' + esc(a.version) + '</div><div><b>Category</b>' + esc(a.category) + '</div>' +
-      (a.download ? '<div><b>Works on</b>Windows 10 and 11 (64-bit), Mac with an Apple chip' + (android[a.id] ? ', Android 7 and newer' : '') + '</div><div><b>Size</b>Windows ' + mb(a.download.windows) + ' · Mac ' + mb(a.download['mac-arm64']) + '</div>' : '<div><b>Works on</b>Any modern web browser</div>') +
+      (a.download ? '<div><b>Works on</b>Windows 10 and 11 (64-bit)' + (a.windowsOnly ? '' : ', Mac with an Apple chip') + (android[a.id] ? ', Android 7 and newer' : '') + '</div><div><b>Size</b>Windows ' + mb(a.download.windows) + (a.download['mac-arm64'] ? ' · Mac ' + mb(a.download['mac-arm64']) : '') + '</div>' : '<div><b>Works on</b>Any modern web browser</div>') +
       '<div><b>Price</b>Free</div></div></div></div></div>';
   }
   function gamePage(g) {

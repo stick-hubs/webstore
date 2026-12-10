@@ -1,0 +1,12 @@
+{
+ "windows": {
+  "name": "helvetic.exe",
+  "size": 87453696,
+  "sha256": "1481d8bf529cb2c7e883ca9d3bd4f86c043727b5e3b2edfbfd2a6120f0838662",
+  "parts": [
+   "helvetic.exe.part1",
+   "helvetic.exe.part2"
+  ],
+  "version": "1.0.0"
+ }
+}
