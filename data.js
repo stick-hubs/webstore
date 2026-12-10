@@ -149,13 +149,14 @@ var STORE = {
       iconSvg: '<svg viewBox="0 0 64 64"><defs><linearGradient id="svzg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0675b"/><stop offset="1" stop-color="#b81d12"/></linearGradient><linearGradient id="svzs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><circle cx="32" cy="32" r="30" fill="url(#svzg)" stroke="#8f150c" stroke-width="2"/><path d="M10 44 24 22l7 10 6-8 17 20Z" fill="#fff"/><path d="M24 22l4.2 6.4-3-1.6-2.6 3.4-2.4-2.2Z M37 24l4.5 5.3-2.6-1-2.2 2.6-2-2.2Z" fill="#c9d6e6"/><ellipse cx="32" cy="17" rx="21" ry="11" fill="url(#svzs)"/></svg>',
       color: '#d52b1e',
       tagline: 'A web engine made by Stick Hubs. It draws every page itself.',
-      desc: 'Svizra is a little web browser with its own engine. It reads each page and draws the words, boxes, colours and pictures by itself, without Chromium drawing the page. It is written in Helvetic Script. To keep everyone safe, it opens Stick Hubs, Wikipedia and the websites that Swiss trusts.',
+      desc: 'Svizra is a little web browser with its own engine. It reads each page and draws the words, boxes, colours and pictures by itself, without Chromium drawing the page. It is written in Helvetic Script, and page scripts run in a locked script box. To keep everyone safe, it opens Stick Hubs, Wikipedia and the websites that Swiss trusts.',
       features: [
         'Its own engine: HTML and CSS, text, links, lists, tables, floats, flex boxes, grids, gradients and pictures.',
         'Address bar, back, forward, reload and a home page with Swiss search.',
         'Search boxes, tick boxes and drop-down lists work.',
         'Written in Helvetic Script, and you can read its code.',
-        'Not yet: JavaScript and videos.'
+        'JavaScript runs in a locked script box, so menus, buttons and search boxes made with JavaScript work too.',
+        'Not yet: videos.'
       ],
       shots: [], open: '/svizra/'
     }
