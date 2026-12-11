@@ -23,11 +23,13 @@ var STORE = {
       note: 'Open gitflare.exe. To add it to your Start menu, open Settings in GitFlare and press "Add GitFlare to the Start menu and desktop". Git logo by Jason Long, CC BY 3.0.'
     },
     {
-      id: 'helvetic', kind: 'app', name: 'Helvetic Script', category: 'Developer tools', publisher: 'Helvetic Software', version: '1.0.0', isNew: true, date: '10 Dec 2026',
+      id: 'helvetic', kind: 'app', name: 'Helvetic Script', category: 'Developer tools', publisher: 'Helvetic Software', version: '2.0.0', isNew: true, date: '11 Dec 2026',
       icon: 'img/helvetic.png', color: '#3a2a4a',
       tagline: 'Write and run Helvetic Script on your own computer, like Python.',
       desc: 'Helvetic Script is the Stick Hubs language. This app lets you use it outside BluePixel, the way Python works: open the Helvetic editor, write a program and press Run, or type "helvetic game.hel" in the Command Prompt. Mistakes are found before your code runs, with tips that explain how to fix them. The app runs only on your computer: it is not a website. Making games with sprites still happens in BluePixel.',
       features: [
+        'New: Helvetic Script 2! / means inside (player/x), div divides, and /print, /cls, /wait and /color commands.',
+        'Old code still runs as Helvetic Script 1, and the Upgrade button changes it to Helvetic Script 2 for you.',
         'Helvetic editor: line numbers, Run (F5), Stop, and the output below your code.',
         'Red line numbers show mistakes while you type, with a tip for each one.',
         'ask("Your name?") waits for an answer, so you can make quizzes and text games.',
@@ -37,7 +39,7 @@ var STORE = {
         'Works without the internet.'
       ],
       shots: ['img/helvetic-shot-1.jpg', 'img/helvetic-shot-2.jpg'],
-      download: { app: 'helvetic', windows: 87453696 },
+      download: { app: 'helvetic', windows: 87469056 },
       windowsOnly: true,
       note: 'Open helvetic.exe, then press Install at the top right of the editor to add it to your Start menu.'
     },
