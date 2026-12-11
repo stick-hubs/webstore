@@ -72,14 +72,12 @@
   var slides = [
     { tag: 'New app', title: 'MX Launcher', text: 'All your BluePixel games in one place, played in the Flash-style MX Client.', href: '#/app/mx-launcher',
       bg: 'linear-gradient(120deg, #3a0a0e, #8a1a1e 55%, #e0463c)', art: 'img/mx-launcher.png' },
-    { tag: 'New game', title: 'Age of Heroes', text: 'A 5v5 battle arena like DotA: 10 heroes, 3 lanes, online with friends.', href: '#/game/age-of-heroes',
-      bg: 'url(/games/ageofheroes.jpg) center/cover' },
-    { tag: '3D game', title: 'Brick Battle', text: 'Blue vs Red in a classic brick arena. Swords, rockets and bombs!', href: '#/game/brick-battle',
-      bg: 'url(/games/brickbattle.jpg) center 60%/cover' },
     { tag: 'Web browser', title: 'SwiftNet', text: 'A fast browser made for Stick Hubs, with an offline game Arcade.', href: '#/app/swiftnet',
       bg: 'linear-gradient(120deg, #0f2f5c, #2a6ab8 55%, #7cc0f5)', art: '/downloads/swiftnet-icon.png' },
-    { tag: 'Strategy', title: 'Stick Legions II', text: 'Build an army and destroy the enemy statue. Now with a square screen.', href: '#/game/stick-legions-2',
-      bg: 'url(/hero2.jpg) center/cover' }
+    { tag: 'Game', title: 'Zombie Survival 2009', text: 'Survive 5 nights of zombies, alone or online with up to 10 friends.', href: '#/game/zombie-survival',
+      bg: 'url(/games/zombie2009.jpg) center/cover' },
+    { tag: 'Game', title: 'Stick Physics', text: 'A ragdoll sandbox: drag, throw, slice and blow things up.', href: '#/game/stick-physics',
+      bg: 'url(/games/physics.jpg) center/cover' },
   ];
   var heroTimer = null;
   function home() {

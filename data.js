@@ -56,14 +56,14 @@ var STORE = {
         'Your own games folder: MX Launcher makes a folder called "MX launcher" in your home folder. New games show up by themselves.',
         'Drag and drop: drag .sl2 games onto the window to add them.',
         'MX Client: File, View, Control and Help menus with Play, Restart, Pause, Mute sound and Full screen.',
-        'Plays 2D and 3D games, including Brick Battle, Stick Legions II, Hollow Manor and Stick Physics.',
+        'Plays 2D and 3D BluePixel games, like Stick Physics and Age of War Mobile.',
         'Sharp, high quality picture and square screens, like Stick War and Stick Empires.',
         'Sign in with your Stick Hubs account, like Steam: win a game for +5 XP, come back each day for +1 XP. Spend XP in the Catalog on new looks, like a blue or black MX Launcher.',
         'Works without the internet (signing in and XP need it).'
       ],
       shots: ['img/mx-shot-1.jpg', 'img/mx-shot-2.jpg'],
       download: { app: 'mx-launcher', windows: 110710572, 'mac-arm64': 119007057 },
-      whatsnew: 'Version 1.1: sign in with your Stick Hubs account when MX opens (tick Remember me to stay signed in). Win games for XP and spend it in the Stick Hubs Catalog. Also plays Age of Heroes with online rooms for up to 10 players.'
+      whatsnew: 'Version 1.1: sign in with your Stick Hubs account when MX opens (tick Remember me to stay signed in). Win games for XP and spend it in the Stick Hubs Catalog.'
     },
     {
       id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'Helvetic Software', version: '1.2', isNew: true, date: '2026',
@@ -71,7 +71,7 @@ var STORE = {
       tagline: 'A fast web browser made for Stick Hubs, with an offline game Arcade.',
       desc: 'A fast web browser built on Chromium, the same engine as Chrome, made for Stick Hubs. It has tabs, bookmarks, history, downloads, find on page and zoom, plus things only SwiftNet can do.',
       features: [
-        'Arcade, plays offline: download Stick Legions II, League of Nations and Hollow Manor once, then play them with no internet.',
+        'Arcade, plays offline: download Stick Physics and Age of War Mobile once, then play them with no internet.',
         'Opens BluePixel games: double-click a .sl2 file and it plays right away.',
         'Stick Hubs built in: your messages, friend requests and notifications next to any page.',
         'Ad blocker: stops ads and trackers so pages load faster. Turn it off for any site.',
@@ -182,24 +182,10 @@ var STORE = {
     }
   ],
   games: [
-    { id: 'age-of-heroes', name: 'Age of Heroes', category: 'MOBA · 5v5', cover: '/games/ageofheroes.jpg', zip: '/zips/Age_of_Heroes.zip', isNew: true, threeD: true,
-      desc: 'A battle arena like DotA in Warcraft III. Pick one of 10 heroes from the ages with 4 skills each, push 3 lanes with your soldiers, break the towers, buy items and destroy the enemy Wonder. Play the computer, or host an online room for up to 10 players.' },
-    { id: 'brick-battle', name: 'Brick Battle', category: '3D arena', cover: '/games/brickbattle.jpg', zip: '/zips/Brick_Battle.zip', threeD: true,
-      desc: 'Blue team vs Red team in a classic 2006-style 3D brick arena. Fight with a sword, rockets and bombs, and blow the enemy fort apart brick by brick. First team to 20 wipeouts wins. Plays in MX Launcher or BluePixel.' },
-    { id: 'stick-legions-2', name: 'Stick Legions II: Age of Wars', category: 'Strategy', cover: '/hero2.jpg', zip: '/zips/Stick_Legions_II_V2.6.zip',
-      desc: 'Build an army and destroy the enemy statue. Upgrades, abilities, the Carthage and Celt factions, Gold Rush, skins, four campaigns and online play.' },
-    { id: 'hollow-manor', name: 'Hollow Manor', category: 'Point and click', cover: '/games/hollow.jpg', zip: '/zips/Hollow_Manor_V1.0.zip',
-      desc: 'Your cat Pumpkin ran into the old Hollow Manor on a stormy night. Explore 7 rooms, solve puzzles and help Lily, a friendly ghost, find her lost music box key.' },
-    { id: 'league-of-nations', name: 'League of Nations', category: 'War strategy', cover: '/games/league.jpg', zip: '/zips/League_of_Nations_V1.0.zip',
-      desc: 'Lead a nation in the Great War with infantry, cavalry, artillery and tanks. Beat a nation and draw its new border by hand, but its allies can say NO. Make your own Europe in the Map Maker.' },
     { id: 'stick-physics', name: 'Stick Physics', category: 'Ragdoll sandbox', cover: '/games/physics.jpg', zip: '/zips/Stick_Physics.zip',
       desc: 'A ragdoll sandbox like Melon Playground. Drop in stickmen, crates, melons, swords, cannons, bombs and TNT, then drag, throw, pin, slice and blow things up.' },
     { id: 'zombie-survival', name: 'Zombie Survival 2009', category: 'Survival', cover: '/games/zombie2009.jpg', zip: '/zips/Zombie_Survival_2009.zip', web: true,
       desc: 'Hold out against waves of zombies across 5 nights: the city, an old school, a dark forest, a shopping mall and a military base. Play alone or online with up to 10 friends.' },
-    { id: 'battle-chess', name: 'Battle Chess', category: 'Chess', cover: '/games/battlechess.jpg', zip: '/zips/Battle_Chess.zip',
-      desc: 'Real chess with Stick Legions armies. Every capture is a fight. Play the computer (Easy or Normal) or a friend.' },
-    { id: 'sort-it', name: 'Sort It!', category: 'Quiz', cover: '/games/sortit.jpg', zip: '/zips/Sort_It_Quiz.zip',
-      desc: 'Organic or non-organic? Tap the right bin before time runs out. 15 questions from 20 items, with stars at the end and a high score board.' },
     { id: 'age-of-war', name: 'Age of War Mobile', category: 'Strategy', cover: '/games/ageofwar.jpg', zip: '/zips/Age_of_War_Mobile.zip',
       desc: 'Train units through the Stone Age, Medieval and Modern ages, and call down a meteor.' }
   ]
