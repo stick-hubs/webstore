@@ -1,0 +1,11 @@
+{
+ "windows": {
+  "name": "GitFlare-Setup-1.3.0.exe",
+  "size": 22710384,
+  "sha256": "4650d892d85f4164a6cb45b378aa46eaed2400a14501ca75b1fd37ba86d44d66",
+  "parts": [
+   "GitFlare-Setup-1.3.0.exe.part1"
+  ],
+  "version": "1.3.0"
+ }
+}
