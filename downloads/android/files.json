@@ -1,14 +1,14 @@
 {
  "mx-launcher": {
   "name": "MX-Launcher.apk",
-  "size": 1675856,
-  "sha256": "d96cca670416d74c40cb3c6ddfefbe4d451533799c30b97393b955db6236888d",
+  "size": 1680528,
+  "sha256": "a1d0ee09200142e917e7c8b3022bdca67a71865e92f9acfe466e5d23f56d8156",
   "version": "1.0"
  },
  "swiftnet": {
   "name": "SwiftNet.apk",
-  "size": 1749465,
-  "sha256": "89b1ba60c6b53af73fa2a5f160b57f9dd86a8ca583183f1519b56a63ae168648",
+  "size": 1754177,
+  "sha256": "f8bd7bcf2f791c878128e620643a6e944d599c1f620233c8c693bc57624fbfca",
   "version": "1.2"
  }
 }
