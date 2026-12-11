@@ -3,7 +3,7 @@ var STORE = {
   site: 'https://stick-hubs.github.io/',
   items: [
     {
-      id: 'gitflare', kind: 'app', name: 'GitFlare', category: 'Developer tools', publisher: 'Helvetic Software', version: '1.0.0', isNew: true, date: '11 Dec 2026',
+      id: 'gitflare', kind: 'app', name: 'GitFlare', category: 'Developer tools', publisher: 'Helvetic Software', version: '1.1.0', isNew: true, date: '11 Dec 2026',
       icon: 'img/gitflare.png', color: '#f05032',
       tagline: 'A file explorer with Git superpowers: history, branches and time travel.',
       desc: 'GitFlare looks like the Windows 7 Explorer with a GitHub style, and it has three drives. Windows (C:) shows the folders you allow. CI/CD Cloud (D:) shows your Ci/Cd cloud files after you sign in with Skyclouds. GitFlare (G:) is Git storage: every change is saved, so you can see the history of any file, compare versions in green and red, try ideas on a branch, and time travel to how a project looked on any day. On G:, capital letters count, so File.txt and file.txt can live side by side, and GitFlare warns you before copying them to Windows. It can also clone, push and pull repositories on GitHub and Bitbucket.',
@@ -15,10 +15,13 @@ var STORE = {
         'Time travel: open a repository exactly as it was on any day.',
         'Classic toolbar: Up, Cut, Copy, Paste, Delete, Rename, New folder and Properties.',
         'Clone, Push and Pull with GitHub and Bitbucket (with a token you make yourself).',
-        'Runs .hel files with the Helvetic Script app, edits text files and reads .md files.'
+        'Runs .hel files with the Helvetic Script app, edits text files and reads .md files.',
+        'New in 1.1: a Preview pane for pictures, music (with play), Markdown and colored code, including Helvetic Script 2.',
+        'New in 1.1: Back up a repository with all its history to Ci/Cd cloud (D:), and Restore it to G: any time.',
+        'New in 1.1: its own taskbar button and icon, so a pinned GitFlare opens GitFlare (not Edge).'
       ],
       shots: ['img/gitflare-shot-1.jpg', 'img/gitflare-shot-2.jpg'],
-      download: { app: 'gitflare', windows: 88089088 },
+      download: { app: 'gitflare', windows: 88123392 },
       windowsOnly: true,
       note: 'Open gitflare.exe. To add it to your Start menu, open Settings in GitFlare and press "Add GitFlare to the Start menu and desktop". Git logo by Jason Long, CC BY 3.0.'
     },

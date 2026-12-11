@@ -1,0 +1,12 @@
+{
+ "windows": {
+  "name": "gitflare.exe",
+  "size": 88123392,
+  "sha256": "066344e9678ce1cf8b20dd4002949a269abddebaf79d491a88115b55b4e2683a",
+  "parts": [
+   "gitflare.exe.part1",
+   "gitflare.exe.part2"
+  ],
+  "version": "1.1.0"
+ }
+}
