@@ -3038,9 +3038,11 @@ var qrcode = function() {
         for (const c of chunks) { out.set(c, at); at += c.length; }
         return out;
       })().then(data => {
-        // .sl2 and .sl (BluePixel) files: "STICKLAB", a version byte (2 or 1), then the project scrambled with a 16-byte key.
+        // .bpx, .sl2 and .sl (BluePixel) files: "STICKLAB", a format byte (3, 2 or 1), then the project scrambled with a 16-byte key.
         const MAGIC = [83, 84, 73, 67, 75, 76, 65, 66];
         if (data.length > 9 && MAGIC.every((b, i) => data[i] === b)) {
+          // format 3 (.bpx) means Helvetic Script 2; 1 and 2 (.sl, .sl2) mean Helvetic Script 1
+          try { if (window.Run32Bridge) Run32Bridge.hsVersion = data[8] >= 3 ? 2 : 1; } catch (e) {}
           const KEY = [0x5a, 0x17, 0xc3, 0x2e, 0x91, 0x4b, 0xe8, 0x06, 0x7d, 0xb2, 0x39, 0xf4, 0x60, 0x0d, 0xa5, 0x8c];
           const body = data.subarray(9);
           const out = new Uint8Array(body.length);

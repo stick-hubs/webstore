@@ -101,7 +101,7 @@ public class ArcadeActivity extends Activity {
         handleIncoming(intent);
     }
 
-    /** A .sl2 opened from a file manager or shared to MX: copy it in and play it. */
+    /** A .bpx or .sl2 opened from a file manager or shared to MX: copy it in and play it. */
     private boolean handleIncoming(Intent intent) {
         if (intent == null) return false;
         Uri uri = null;
@@ -110,7 +110,7 @@ public class ArcadeActivity extends Activity {
         if (uri == null) return false;
         String name = copyIn(uri);
         if (name == null) {
-            Toast.makeText(this, "The SwiftNet Arcade can only open .sl2 games (or a Stick Hubs .zip with one inside)", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "The SwiftNet Arcade can only open BluePixel games (.bpx, .sl2) (or a Stick Hubs .zip with one inside)", Toast.LENGTH_LONG).show();
             return false;
         }
         play(name);
@@ -138,7 +138,7 @@ public class ArcadeActivity extends Activity {
                 ZipEntry e;
                 while ((e = zip.getNextEntry()) != null) {
                     String n = new File(e.getName()).getName();
-                    if (e.isDirectory() || !n.toLowerCase().matches(".*\\.(sl2|sl|sb3)$")) continue;
+                    if (e.isDirectory() || !n.toLowerCase().matches(".*\\.(bpx|sl2|sl|sb3)$")) continue;
                     n = n.replaceAll("[\\\\/:*?\"<>|]", "_");
                     try (OutputStream out = new FileOutputStream(new File(games, n))) { copy(zip, out); }
                     if (found == null) found = n;
@@ -146,7 +146,7 @@ public class ArcadeActivity extends Activity {
             } catch (Exception ex) { return null; }
             return found;
         }
-        if (!low.matches(".*\\.(sl2|sl|sb3)$")) return null;
+        if (!low.matches(".*\\.(bpx|sl2|sl|sb3)$")) return null;
         name = name.replaceAll("[\\\\/:*?\"<>|]", "_");
         try (InputStream in = getContentResolver().openInputStream(uri);
              OutputStream out = new FileOutputStream(new File(games, name))) {
@@ -234,7 +234,7 @@ public class ArcadeActivity extends Activity {
             if (files == null) return "[]";
             Arrays.sort(files, (a, b) -> a.getName().compareToIgnoreCase(b.getName()));
             for (File f : files) {
-                if (!f.getName().toLowerCase().matches(".*\\.(sl2|sl|sb3)$")) continue;
+                if (!f.getName().toLowerCase().matches(".*\\.(bpx|sl2|sl|sb3)$")) continue;
                 try {
                     JSONObject o = new JSONObject();
                     o.put("file", f.getName());

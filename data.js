@@ -48,13 +48,13 @@ var STORE = {
       note: 'Open helvetic.exe, then press Install at the top right of the editor to add it to your Start menu.'
     },
     {
-      id: 'mx-launcher', kind: 'app', name: 'MX Launcher', category: 'Games', publisher: 'Helvetic Software', version: '1.1.0', isNew: true, date: '7 Dec 2026',
+      id: 'mx-launcher', kind: 'app', name: 'MX Launcher', category: 'Games', publisher: 'Helvetic Software', version: '1.2.0', isNew: true, date: '11 Dec 2026',
       icon: 'img/mx-launcher.png', color: '#b3141b',
       tagline: 'All your BluePixel games in one place, played in the MX Client.',
-      desc: 'MX Launcher keeps your BluePixel games together. Put your .sl2 games in the MX launcher folder (MX Launcher makes it for you), pick one and press Play MX games. It opens in the MX Client, a game player in the style of the old Flash Player: the game in the middle with black on both sides.',
+      desc: 'MX Launcher keeps your BluePixel games together. Put your BluePixel games (.bpx or .sl2) in the MX launcher folder (MX Launcher makes it for you), pick one and press Play MX games. It opens in the MX Client, a game player in the style of the old Flash Player: the game in the middle with black on both sides.',
       features: [
         'Your own games folder: MX Launcher makes a folder called "MX launcher" in your home folder. New games show up by themselves.',
-        'Drag and drop: drag .sl2 games onto the window to add them.',
+        'Drag and drop: drag .bpx or .sl2 games onto the window to add them.',
         'MX Client: File, View, Control and Help menus with Play, Restart, Pause, Mute sound and Full screen.',
         'Plays 2D and 3D BluePixel games, like Stick Physics and Age of War Mobile.',
         'Sharp, high quality picture and square screens, like Stick War and Stick Empires.',
@@ -62,17 +62,17 @@ var STORE = {
         'Works without the internet (signing in and XP need it).'
       ],
       shots: ['img/mx-shot-1.jpg', 'img/mx-shot-2.jpg'],
-      download: { app: 'mx-launcher', windows: 110710572, 'mac-arm64': 119007057 },
-      whatsnew: 'Version 1.1: sign in with your Stick Hubs account when MX opens (tick Remember me to stay signed in). Win games for XP and spend it in the Stick Hubs Catalog.'
+      download: { app: 'mx-launcher', windows: 110742879, 'mac-arm64': 119015566 },
+      whatsnew: 'Version 1.2: plays .bpx games from the new BluePixel, made with Helvetic Script 2. Old .sl2 games still play like before. Version 1.1: sign in with your Stick Hubs account and win games for XP.'
     },
     {
-      id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'Helvetic Software', version: '1.2', isNew: true, date: '2026',
+      id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'Helvetic Software', version: '1.3', isNew: true, date: '11 Dec 2026',
       icon: '/downloads/swiftnet-icon.png', color: '#2a6ab8',
       tagline: 'A fast web browser made for Stick Hubs, with an offline game Arcade.',
       desc: 'A fast web browser built on Chromium, the same engine as Chrome, made for Stick Hubs. It has tabs, bookmarks, history, downloads, find on page and zoom, plus things only SwiftNet can do.',
       features: [
         'Arcade, plays offline: download Stick Physics and Age of War Mobile once, then play them with no internet.',
-        'Opens BluePixel games: double-click a .sl2 file and it plays right away.',
+        'Opens BluePixel games: double-click a .bpx or .sl2 file and it plays right away.',
         'Stick Hubs built in: your messages, friend requests and notifications next to any page.',
         'Ad blocker: stops ads and trackers so pages load faster. Turn it off for any site.',
         'New tab page with a clock, the weather, search, your offline games and your favourite sites.',
@@ -81,9 +81,9 @@ var STORE = {
         'Claude panel: chat with Claude next to any page (with a free claude.ai account).',
         'Private: your history and bookmarks stay on your computer.'
       ],
-      download: { app: 'swiftnet', windows: 111171576, 'mac-arm64': 119771476 },
+      download: { app: 'swiftnet', windows: 111166599, 'mac-arm64': 119779469 },
       shots: ['img/swiftnet-ribbon.jpg', 'img/swiftnet-file.jpg'],
-      whatsnew: 'Version 1.2: a File Explorer style ribbon with Home, View and Tools tabs and Windows 7 style icons. The blue File tab opens your settings: look, search engine, ad blocker and bookmarks bar.'
+      whatsnew: 'Version 1.3: plays .bpx games (Helvetic Script 2) and the Arcade now has Stick Physics and Age of War Mobile. Version 1.2: a File Explorer style ribbon with Home, View and Tools tabs and Windows 7 style icons. The blue File tab opens your settings: look, search engine, ad blocker and bookmarks bar.'
     },
     {
       id: 'hvs-office', kind: 'app', name: 'HVS Office', category: 'Productivity', publisher: 'Helvetic Software', version: '1.0', date: '2026',

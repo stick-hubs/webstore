@@ -1,24 +1,24 @@
 {
  "windows": {
   "name": "SwiftNet-windows.exe",
-  "size": 111171576,
-  "sha256": "715609dfc164ebb4d64210379379ff25ddcc03637f12334bd9f9acf1b3dffbb3",
+  "size": 111166599,
+  "sha256": "54762d88996157c66533ed371bf060f3794deb2c420f62d5ca0e98379dd37f18",
   "parts": [
    "SwiftNet-windows.exe.part1",
    "SwiftNet-windows.exe.part2",
    "SwiftNet-windows.exe.part3"
   ],
-  "version": "1.2.0"
+  "version": "1.3.0"
  },
  "mac-arm64": {
   "name": "SwiftNet-mac-arm64.zip",
-  "size": 119771476,
-  "sha256": "fe4332339b5cab8520af6ba0fcf490b1cb359fa4f2dd4750ad6722c4014eaf4c",
+  "size": 119779469,
+  "sha256": "2a571be198a6e2ac3fdde52f315b15a00355ce3489e15865edc8c44c8d0ab195",
   "parts": [
    "SwiftNet-mac-arm64.zip.part1",
    "SwiftNet-mac-arm64.zip.part2",
    "SwiftNet-mac-arm64.zip.part3"
   ],
-  "version": "1.2.0"
+  "version": "1.3.0"
  }
 }

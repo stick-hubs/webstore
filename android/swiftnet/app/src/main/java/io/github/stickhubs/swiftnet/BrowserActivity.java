@@ -375,7 +375,7 @@ public class BrowserActivity extends Activity {
                 r.setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED);
                 r.setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, name);
                 ((DownloadManager) getSystemService(DOWNLOAD_SERVICE)).enqueue(r);
-                boolean game = name.toLowerCase().matches(".*\\.(sl2|zip)$");
+                boolean game = name.toLowerCase().matches(".*\\.(bpx|sl2|zip)$");
                 Toast.makeText(this, game ? "Downloading " + name + ". Open the Arcade and tap Add games to play it." : "Downloading " + name, Toast.LENGTH_LONG).show();
             } catch (Exception e) {
                 // blob: and data: downloads can't go through the download manager
