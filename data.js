@@ -3,7 +3,7 @@ var STORE = {
   site: 'https://stick-hubs.github.io/',
   items: [
     {
-      id: 'angles', kind: 'app', name: 'Angles', category: 'Utilities', publisher: 'Helvetic Software', version: '1.0.1', isNew: true, date: '12 Dec 2026',
+      id: 'angles', kind: 'app', name: 'Angles', category: 'Utilities', publisher: 'Connexion', version: '1.0.1', isNew: true, date: '12 Dec 2026',
       icon: 'img/angles.png', color: '#f97316',
       tagline: 'Install and update Stick Hubs apps safely, and clean up old copies.',
       desc: 'Angles is the safe way to get Stick Hubs apps on Windows. It downloads apps only from the Web Store and checks every download against the Web Store\'s fingerprint before installing anything. Updates are put next to your old version first, so a broken update never leaves you without the app. Angles also finds old copies of Stick Hubs apps in your Downloads, Desktop and Documents, and fixes shortcuts and taskbar pins that still open an old version.',
@@ -22,7 +22,7 @@ var STORE = {
       note: 'Open Angles-Setup-1.0.1.exe and follow the steps. If Windows says "Windows protected your PC", press More info, then Run anyway (Angles isn\'t signed with a paid certificate).'
     },
     {
-      id: 'gitflare', kind: 'app', name: 'GitFlare', category: 'Developer tools', publisher: 'Helvetic Software', version: '2.0.1', isNew: true, date: '12 Dec 2026',
+      id: 'gitflare', kind: 'app', name: 'GitFlare', category: 'Developer tools', publisher: 'Connexion', version: '2.0.1', isNew: true, date: '12 Dec 2026',
       icon: 'img/gitflare.png', color: '#f05032',
       tagline: 'A file explorer with Git superpowers: history, branches and time travel.',
       desc: 'GitFlare looks like the Windows 7 Explorer with a GitHub style, and it has three drives. Windows (C:) shows the folders you allow. CI/CD Cloud (D:) shows your Ci/Cd cloud files after you sign in with Skyclouds. GitFlare (G:) is Git storage: every change is saved, so you can see the history of any file, compare versions in green and red, try ideas on a branch, and time travel to how a project looked on any day. On G:, capital letters count, so File.txt and file.txt can live side by side, and GitFlare warns you before copying them to Windows. It can also clone, push and pull repositories on GitHub and Bitbucket.',
@@ -55,7 +55,7 @@ var STORE = {
       note: 'Open GitFlare-Setup-2.0.1.exe and follow the steps. If Windows says "Windows protected your PC", press More info, then Run anyway (GitFlare isn\'t signed with a paid certificate). Updating from an older GitFlare keeps your G: drive. Git logo by Jason Long, CC BY 3.0.'
     },
     {
-      id: 'helvetic', kind: 'app', name: 'Helvetic Script', category: 'Developer tools', publisher: 'Helvetic Software', version: '2.0.0', isNew: true, date: '11 Dec 2026',
+      id: 'helvetic', kind: 'app', name: 'Helvetic Script', category: 'Developer tools', publisher: 'Connexion', version: '2.0.0', isNew: true, date: '11 Dec 2026',
       icon: 'img/helvetic.png', color: '#3a2a4a',
       tagline: 'Write and run Helvetic Script on your own computer, like Python.',
       desc: 'Helvetic Script is the Stick Hubs language. This app lets you use it outside BluePixel, the way Python works: open the Helvetic editor, write a program and press Run, or type "helvetic game.hel" in the Command Prompt. Mistakes are found before your code runs, with tips that explain how to fix them. The app runs only on your computer: it is not a website. Making games with sprites still happens in BluePixel.',
@@ -76,7 +76,7 @@ var STORE = {
       note: 'Open helvetic.exe, then press Install at the top right of the editor to add it to your Start menu.'
     },
     {
-      id: 'mx-launcher', kind: 'app', name: 'MX Launcher', category: 'Games', publisher: 'Helvetic Software', version: '1.2.0', isNew: true, date: '11 Dec 2026',
+      id: 'mx-launcher', kind: 'app', name: 'MX Launcher', category: 'Games', publisher: 'Connexion', version: '1.2.0', isNew: true, date: '11 Dec 2026',
       icon: 'img/mx-launcher.png', color: '#b3141b',
       tagline: 'All your BluePixel games in one place, played in the MX Client.',
       desc: 'MX Launcher keeps your BluePixel games together. Put your BluePixel games (.bpx or .sl2) in the MX launcher folder (MX Launcher makes it for you), pick one and press Play MX games. It opens in the MX Client, a game player in the style of the old Flash Player: the game in the middle with black on both sides.',
@@ -94,7 +94,7 @@ var STORE = {
       whatsnew: 'Version 1.2: plays .bpx games from the new BluePixel, made with Helvetic Script 2. Old .sl2 games still play like before. Version 1.1: sign in with your Stick Hubs account and win games for XP.'
     },
     {
-      id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'Helvetic Software', version: '1.5', isNew: true, date: '12 Dec 2026',
+      id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'Connexion', version: '1.5', isNew: true, date: '12 Dec 2026',
       icon: '/downloads/swiftnet-icon.png?v=2', color: '#f97316',
       tagline: 'A fast web browser made for Stick Hubs, with an offline game Arcade.',
       desc: 'A fast web browser built on Chromium, the same engine as Chrome, made for Stick Hubs. It has tabs, tab groups, history, downloads, find on page and zoom, plus things only SwiftNet can do.',
@@ -118,7 +118,7 @@ var STORE = {
       whatsnew: 'Version 1.5: a new logo (Stick Hubs branching out into everything, inside a globe), Forgejo-style line icons, tab groups, sleeping tabs, and Dark Modern Orange. Bookmarks are gone: the bookmarks you saved stay on your computer, untouched. Version 1.4: the Modern Orange look is the new default (Aero is still in Settings). The Downloads page shows your files flying into a folder, with the percent, time left, Pause and Cancel. Fixed: a tab could load forever, even Stick Hubs; now a page that stops answering shows a Try again page after 30 seconds. Version 1.3: plays .bpx games (Helvetic Script 2) and the Arcade now has Stick Physics and Age of War Mobile. Version 1.2: a File Explorer style ribbon with Home, View and Tools tabs and Windows 7 style icons. The blue File tab opens your settings: look, search engine, ad blocker and bookmarks bar.'
     },
     {
-      id: 'hvs-office', kind: 'app', name: 'HVS Office', category: 'Productivity', publisher: 'Helvetic Software', version: '1.0', date: '2026',
+      id: 'hvs-office', kind: 'app', name: 'HVS Office', category: 'Productivity', publisher: 'Connexion', version: '1.0', date: '2026',
       icon: '/downloads/hvs-office-icon.png', color: '#2f7d32',
       tagline: 'Writer, Calc and Slides in the classic 2010 ribbon style.',
       desc: 'Three office programs in the classic 2010 ribbon style: HVS Writer for documents, HVS Calc for spreadsheets and HVS Slides for presentations.',
@@ -134,7 +134,7 @@ var STORE = {
       whatsnew: 'First version.'
     },
     {
-      id: 'media-player', kind: 'app', name: 'Media Player', category: 'Music and video', publisher: 'Helvetic Software', version: '1.0', date: '2026',
+      id: 'media-player', kind: 'app', name: 'Media Player', category: 'Music and video', publisher: 'Connexion', version: '1.0', date: '2026',
       icon: '/downloads/media-player-icon.png', color: '#1d5fa8',
       tagline: 'A classic glossy music and video player for your own files.',
       desc: 'A classic-style music and video player with a glossy blue look, made for the songs and videos on your computer.',
@@ -150,7 +150,7 @@ var STORE = {
       whatsnew: 'First version.'
     },
     {
-      id: 'lock-in-prayer', kind: 'app', name: 'Lock in: Prayer', category: 'Lifestyle', publisher: 'Helvetic Software', version: '1.0', date: '2026',
+      id: 'lock-in-prayer', kind: 'app', name: 'Lock in: Prayer', category: 'Lifestyle', publisher: 'Connexion', version: '1.0', date: '2026',
       icon: '/downloads/lock-in-prayer-icon.png', color: '#0f7a5c',
       tagline: 'Never skip a prayer: it locks your computer until you pray.',
       desc: 'When it\'s time for Subuh, Dzuhur, Ashar, Maghrib or Isya, Lock in: Prayer locks your computer. Put your laptop or webcam at the side of your prayer mat and pray: the camera sees you berdiri, ruku\', sujud and duduk, counts your rakaat, and unlocks when you finish.',
@@ -168,7 +168,7 @@ var STORE = {
       whatsnew: 'First version.'
     },
     {
-      id: 'bluepixel', kind: 'web', name: 'BluePixel', category: 'Game maker', publisher: 'Helvetic Software', version: '1.5.1', date: '2026',
+      id: 'bluepixel', kind: 'web', name: 'BluePixel', category: 'Game maker', publisher: 'Connexion', version: '1.5.1', date: '2026',
       iconSvg: '<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#2a6ab8"/><path d="M26 12 h12 M28 12 v14 L16 48 a3.5 3.5 0 0 0 3 5 h26 a3.5 3.5 0 0 0 3-5 L36 26 V12" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M21 40 h22" stroke="#ffcf3f" stroke-width="4" stroke-linecap="round"/></svg>',
       color: '#2a6ab8',
       tagline: 'Make your own games with blocks or Helvetic Script code, in 2D and 3D.',
@@ -186,7 +186,7 @@ var STORE = {
       whatsnew: 'Green Run button and square game screens.'
     },
     {
-      id: 'swiss', kind: 'web', name: 'Swiss', category: 'Search', publisher: 'Helvetic Software', version: 'Web', date: '2026',
+      id: 'swiss', kind: 'web', name: 'Swiss', category: 'Search', publisher: 'Connexion', version: 'Web', date: '2026',
       iconSvg: '<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#3f86c9"/><circle cx="28" cy="28" r="12" fill="none" stroke="#fff" stroke-width="5"/><path d="M37 37 L50 50" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>',
       color: '#3f86c9',
       tagline: 'A calm, simple search engine inside Stick Hubs.',
@@ -195,7 +195,7 @@ var STORE = {
       shots: [], open: '/swiss/'
     },
     {
-      id: 'spelling-bee', kind: 'web', name: 'Spelling Bee', category: 'Education', publisher: 'Helvetic Software', version: '1.0', isNew: true, date: '9 Dec 2026',
+      id: 'spelling-bee', kind: 'web', name: 'Spelling Bee', category: 'Education', publisher: 'Connexion', version: '1.0', isNew: true, date: '9 Dec 2026',
       iconSvg: '<svg viewBox="0 0 64 64">        <defs>          <radialGradient id="sbhx" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#fff7c4"/><stop offset=".6" stop-color="#ffd34d"/><stop offset="1" stop-color="#e09c00"/></radialGradient>          <linearGradient id="sbbd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe680"/><stop offset="1" stop-color="#f0a800"/></linearGradient>          <linearGradient id="sbwg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#bfe3ff" stop-opacity=".75"/></linearGradient>          <linearGradient id="sbsh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>        </defs>        <path d="M32 3 L57 17.5 V46.5 L32 61 L7 46.5 V17.5 Z" fill="url(#sbhx)" stroke="#a87400" stroke-width="2.2" stroke-linejoin="round"/>        <path d="M32 6 L54 19 V28 C40 22 24 22 10 28 V19 Z" fill="url(#sbsh)"/>        <ellipse cx="24" cy="25" rx="8" ry="6" fill="url(#sbwg)" stroke="#5b8fc4" stroke-width="1.2" transform="rotate(-25 24 25)"/>        <ellipse cx="38" cy="23" rx="8" ry="6" fill="url(#sbwg)" stroke="#5b8fc4" stroke-width="1.2" transform="rotate(20 38 23)"/>        <ellipse cx="31" cy="37" rx="13" ry="10" fill="url(#sbbd)" stroke="#5a3a00" stroke-width="1.8"/>        <path d="M26 28.5 C24 33 24 41 26 45.5 M33 27.5 C31 32 31 42 33 47" stroke="#3a2600" stroke-width="3.4" fill="none" stroke-linecap="round"/>        <circle cx="43" cy="35" r="5.2" fill="#3a2600"/>        <circle cx="44.6" cy="33.6" r="1.4" fill="#fff"/>        <path d="M45 30 C47 25 50 24 51 24 M42 30 C43 25 45 23 46 23" stroke="#3a2600" stroke-width="1.4" fill="none" stroke-linecap="round"/>        <path d="M18 37 L14 38 L18 39.5 Z" fill="#3a2600"/>        <ellipse cx="29" cy="32" rx="7" ry="2.2" fill="#fff" opacity=".55"/>      </svg>',
       color: '#f4b400',
       tagline: 'Hear the word, spell it, and practise for your next spelling contest.',
