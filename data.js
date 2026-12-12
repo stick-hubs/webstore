@@ -3,7 +3,7 @@ var STORE = {
   site: 'https://stick-hubs.github.io/',
   items: [
     {
-      id: 'gitflare', kind: 'app', name: 'GitFlare', category: 'Developer tools', publisher: 'Helvetic Software', version: '1.3.0', isNew: true, date: '11 Dec 2026',
+      id: 'gitflare', kind: 'app', name: 'GitFlare', category: 'Developer tools', publisher: 'Helvetic Software', version: '2.0.0', isNew: true, date: '12 Dec 2026',
       icon: 'img/gitflare.png', color: '#f05032',
       tagline: 'A file explorer with Git superpowers: history, branches and time travel.',
       desc: 'GitFlare looks like the Windows 7 Explorer with a GitHub style, and it has three drives. Windows (C:) shows the folders you allow. CI/CD Cloud (D:) shows your Ci/Cd cloud files after you sign in with Skyclouds. GitFlare (G:) is Git storage: every change is saved, so you can see the history of any file, compare versions in green and red, try ideas on a branch, and time travel to how a project looked on any day. On G:, capital letters count, so File.txt and file.txt can live side by side, and GitFlare warns you before copying them to Windows. It can also clone, push and pull repositories on GitHub and Bitbucket.',
@@ -26,12 +26,14 @@ var STORE = {
         'New in 1.3: Clean up junk. GitFlare Bot finds temporary files, crash reports and old caches, and you pick what to delete.',
         'New in 1.3: huge folders (50,000 files) scroll smoothly, drag files out to the desktop, and drop files in.',
         'New in 1.3: USB sticks, other drives, network folders, and phones and cameras plugged in with USB.',
-        'New in 1.3: "Open with…" and the Windows right-click menu, GitFlare Inbox for Save windows, and an optional switch to use GitFlare as your file explorer.'
+        'New in 1.3: "Open with…" and the Windows right-click menu, GitFlare Inbox for Save windows, and an optional switch to use GitFlare as your file explorer.',
+        'New in 2.0: GitFlare has its own window. It doesn\'t need Edge, no black terminal window pops up, and it opens fast.',
+        'New in 2.0: the Modern Orange look, and real drag and drop like Explorer: drag files, and whole folders from Windows (C:), out to the desktop or any app.'
       ],
       shots: ['img/gitflare-shot-1.jpg', 'img/gitflare-shot-2.jpg'],
-      download: { app: 'gitflare', windows: 22710384 },
+      download: { app: 'gitflare', windows: 108164411 },
       windowsOnly: true,
-      note: 'Open GitFlare-Setup-1.3.0.exe and follow the steps. If Windows says "Windows protected your PC", press More info, then Run anyway (GitFlare isn\'t signed with a paid certificate). Updating from an older GitFlare keeps your G: drive. Git logo by Jason Long, CC BY 3.0.'
+      note: 'Open GitFlare-Setup-2.0.0.exe and follow the steps. If Windows says "Windows protected your PC", press More info, then Run anyway (GitFlare isn\'t signed with a paid certificate). Updating from an older GitFlare keeps your G: drive. Git logo by Jason Long, CC BY 3.0.'
     },
     {
       id: 'helvetic', kind: 'app', name: 'Helvetic Script', category: 'Developer tools', publisher: 'Helvetic Software', version: '2.0.0', isNew: true, date: '11 Dec 2026',
@@ -73,7 +75,7 @@ var STORE = {
       whatsnew: 'Version 1.2: plays .bpx games from the new BluePixel, made with Helvetic Script 2. Old .sl2 games still play like before. Version 1.1: sign in with your Stick Hubs account and win games for XP.'
     },
     {
-      id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'Helvetic Software', version: '1.3', isNew: true, date: '11 Dec 2026',
+      id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'Helvetic Software', version: '1.4', isNew: true, date: '12 Dec 2026',
       icon: '/downloads/swiftnet-icon.png', color: '#2a6ab8',
       tagline: 'A fast web browser made for Stick Hubs, with an offline game Arcade.',
       desc: 'A fast web browser built on Chromium, the same engine as Chrome, made for Stick Hubs. It has tabs, bookmarks, history, downloads, find on page and zoom, plus things only SwiftNet can do.',
@@ -86,11 +88,12 @@ var STORE = {
         'Badges, screenshots, picture in picture and six looks, from Windows 7 Aero to Stick Legions Carthage and Celts.',
         'Ribbon like File Explorer: Home, View and Tools tabs with Windows 7 style icons. The blue File tab opens your settings.',
         'Claude panel: chat with Claude next to any page (with a free claude.ai account).',
-        'Private: your history and bookmarks stay on your computer.'
+        'Private: your history and bookmarks stay on your computer.',
+        'New in 1.4: the Modern Orange look, a new download page where you watch your files fly into a folder (with Pause), and a fix for tabs that kept loading forever.'
       ],
-      download: { app: 'swiftnet', windows: 111166599, 'mac-arm64': 119779469 },
+      download: { app: 'swiftnet', windows: 111172548, 'mac-arm64': 119781575 },
       shots: ['img/swiftnet-ribbon.jpg', 'img/swiftnet-file.jpg'],
-      whatsnew: 'Version 1.3: plays .bpx games (Helvetic Script 2) and the Arcade now has Stick Physics and Age of War Mobile. Version 1.2: a File Explorer style ribbon with Home, View and Tools tabs and Windows 7 style icons. The blue File tab opens your settings: look, search engine, ad blocker and bookmarks bar.'
+      whatsnew: 'Version 1.4: the Modern Orange look is the new default (Aero is still in Settings). The Downloads page shows your files flying into a folder, with the percent, time left, Pause and Cancel. Fixed: a tab could load forever, even Stick Hubs; now a page that stops answering shows a Try again page after 30 seconds. Version 1.3: plays .bpx games (Helvetic Script 2) and the Arcade now has Stick Physics and Age of War Mobile. Version 1.2: a File Explorer style ribbon with Home, View and Tools tabs and Windows 7 style icons. The blue File tab opens your settings: look, search engine, ad blocker and bookmarks bar.'
     },
     {
       id: 'hvs-office', kind: 'app', name: 'HVS Office', category: 'Productivity', publisher: 'Helvetic Software', version: '1.0', date: '2026',
