@@ -41,7 +41,7 @@ var STORE = {
       note: 'Open Angles-Setup-1.0.1.exe and follow the steps. If Windows says "Windows protected your PC", press More info, then Run anyway (Angles isn\'t signed with a paid certificate).'
     },
     {
-      id: 'gitflare', kind: 'app', name: 'GitFlare', category: 'Developer tools', publisher: 'Connexion', version: '2.0.1', isNew: true, date: '12 Dec 2026',
+      id: 'gitflare', kind: 'app', name: 'GitFlare', category: 'Developer tools', publisher: 'Connexion', version: '2.1.0', isNew: true, date: '13 Dec 2026',
       icon: 'img/gitflare.png', color: '#f05032',
       tagline: 'A file explorer with Git superpowers: history, branches and time travel.',
       desc: 'GitFlare looks like the Windows 7 Explorer with a GitHub style, and it has three drives. Windows (C:) shows the folders you allow. CI/CD Cloud (D:) shows your Ci/Cd cloud files after you sign in with Skyclouds. GitFlare (G:) is Git storage: every change is saved, so you can see the history of any file, compare versions in green and red, try ideas on a branch, and time travel to how a project looked on any day. On G:, capital letters count, so File.txt and file.txt can live side by side, and GitFlare warns you before copying them to Windows. It can also clone, push and pull repositories on GitHub and Bitbucket.',
@@ -66,12 +66,16 @@ var STORE = {
         'New in 1.3: USB sticks, other drives, network folders, and phones and cameras plugged in with USB.',
         'New in 1.3: "Open with…" and the Windows right-click menu, GitFlare Inbox for Save windows, and an optional switch to use GitFlare as your file explorer.',
         'New in 2.0: GitFlare has its own window. It doesn\'t need Edge, no black terminal window pops up, and it opens fast.',
-        'New in 2.0: the Modern Orange look, and real drag and drop like Explorer: drag files, and whole folders from Windows (C:), out to the desktop or any app.'
+        'New in 2.0: the Modern Orange look, and real drag and drop like Explorer: drag files, and whole folders from Windows (C:), out to the desktop or any app.',
+        'New in 2.1: Program Manager, a modern take on the Windows 3.1 classic. Your apps in groups (Connexion apps, Games, Tools and your own), filled in from the Start menu.',
+        'New in 2.1: minimize a group and it becomes a little window icon at the bottom. Drag apps between groups, rename them, and search all your apps.',
+        'New in 2.1: File holds Lock, Sign out, Sleep, Restart and Shut down, just like Exit Windows in Windows 3.1.',
+        'New in 2.1: if you agree, Program Manager can be your Start menu. The Win key opens it, Shift + Win opens the Windows Start menu, and Ctrl + Space works too. Off until you turn it on, and easy to undo.'
       ],
-      shots: ['img/gitflare-shot-1.jpg', 'img/gitflare-shot-2.jpg'],
-      download: { app: 'gitflare', windows: 108121301 },
+      shots: ['img/gitflare-shot-3.jpg', 'img/gitflare-shot-1.jpg', 'img/gitflare-shot-2.jpg'],
+      download: { app: 'gitflare', windows: 108238994 },
       windowsOnly: true,
-      note: 'Open GitFlare-Setup-2.0.1.exe and follow the steps. If Windows says "Windows protected your PC", press More info, then Run anyway (GitFlare isn\'t signed with a paid certificate). Updating from an older GitFlare keeps your G: drive. Git logo by Jason Long, CC BY 3.0.'
+      note: 'Open GitFlare-Setup-2.1.0.exe and follow the steps. If Windows says "Windows protected your PC", press More info, then Run anyway (GitFlare isn\'t signed with a paid certificate). Updating from an older GitFlare keeps your G: drive. Git logo by Jason Long, CC BY 3.0.'
     },
     {
       id: 'helvetic', kind: 'app', name: 'Helvetic Script', category: 'Developer tools', publisher: 'Connexion', version: '2.0.0', isNew: true, date: '11 Dec 2026',
