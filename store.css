@@ -206,3 +206,48 @@ html[data-look="classic"] .note, html[data-look="classic"] .empty { background: 
   html[data-look="luna"] .rail { background: linear-gradient(180deg, #3b8cf5, #0047c2); }
 }
 html[data-look] .slide h1 { color: #fff; }
+
+/* ---- Modern Orange (the Stick Hubs default) and Minimalist: clean and flat. Follows the look picked on Stick Hubs;
+   a Web Store look from the Catalog (data-look) still wins. ---- */
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) {
+  --text: #1f2328; --muted: #59636e; --line: #d0d7de; --link: #c2410c; --glass: #ffffff; --blue: #1f2328;
+  --acc: #f97316; --acc-dark: #c2410c; --acc-darker: #9a3412; --acc-soft: #fff7ed;
+  --font: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+}
+html[data-skin="github"]:not([data-look]) { --link: #0969da; --acc: #59636e; --acc-dark: #1f883d; --acc-darker: #1c8139; --acc-soft: #f6f8fa; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) body { background: #f6f7f9; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) * { text-shadow: none !important; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .top { background: #ffffff; border-bottom: 1px solid var(--line); box-shadow: none; color: var(--text); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .brand { color: var(--text); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .brand b { font: 700 18px/1 var(--font); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .search input { border-radius: 6px; border: 1px solid var(--line); background: #f6f7f9; box-shadow: none; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .search input:focus { border-color: var(--acc); box-shadow: 0 0 0 3px rgba(249,115,22,.18); background: #fff; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .search svg { color: var(--muted); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .toplinks a { color: var(--text); background: #f6f7f9; border: 1px solid var(--line); border-radius: 6px; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .toplinks a:hover { background: #eef1f4; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .rail { background: #ffffff; border-right: 1px solid var(--line); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .rail a svg { color: var(--acc); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .rail a:hover { background: #f3f4f6; border-color: transparent; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .rail a.on { background: var(--acc-soft); border-color: transparent; box-shadow: inset 3px 0 0 var(--acc); color: var(--text); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .rail a.on svg { color: var(--acc-dark); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) h1, html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) h2, html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) h3 { font-family: var(--font); font-weight: 600; color: var(--text); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .slide h1 { color: #fff; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .hero { border: 1px solid var(--line); box-shadow: none; border-radius: 12px; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .slide::after { display: none; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .slide .tag { background: var(--acc); color: #fff; border-radius: 999px; padding: 2px 10px; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .btn { background: var(--acc-dark); border: 1px solid var(--acc-darker); border-radius: 6px; box-shadow: none; font-weight: 600; filter: none; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .btn:hover { background: var(--acc-darker); filter: none; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .btn.green { background: var(--acc-dark); border-color: var(--acc-darker); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .btn.green:hover { background: var(--acc-darker); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .btn.light { color: var(--text); background: #f6f7f9; border-color: var(--line); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .btn.light:hover { background: #eef1f4; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .tile, html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .poster, html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .card {
+  background: #ffffff; border: 1px solid var(--line); box-shadow: none; backdrop-filter: none; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .tile:hover, html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .poster:hover { transform: none; box-shadow: none; border-color: var(--acc); background: var(--acc-soft); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .badge { background: var(--acc-dark); border-radius: 999px; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .tile .free { color: #1a7f37; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .note, html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .empty { background: #f6f7f9; border-color: var(--line); }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .shots img { border-color: var(--line); box-shadow: none; }
+html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) footer { border-top-color: var(--line); }
+@media (max-width: 640px) { html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .rail { background: #ffffff; border-top: 1px solid var(--line); } }
+html[data-skin="orange"]:not([data-look]) footer img[src$="helvetic-logo.png"] { content: url(/helvetic-logo-flat.svg); }
