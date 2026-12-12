@@ -94,25 +94,28 @@ var STORE = {
       whatsnew: 'Version 1.2: plays .bpx games from the new BluePixel, made with Helvetic Script 2. Old .sl2 games still play like before. Version 1.1: sign in with your Stick Hubs account and win games for XP.'
     },
     {
-      id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'Helvetic Software', version: '1.4', isNew: true, date: '12 Dec 2026',
-      icon: '/downloads/swiftnet-icon.png', color: '#2a6ab8',
+      id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'Helvetic Software', version: '1.5', isNew: true, date: '12 Dec 2026',
+      icon: '/downloads/swiftnet-icon.png', color: '#f97316',
       tagline: 'A fast web browser made for Stick Hubs, with an offline game Arcade.',
-      desc: 'A fast web browser built on Chromium, the same engine as Chrome, made for Stick Hubs. It has tabs, bookmarks, history, downloads, find on page and zoom, plus things only SwiftNet can do.',
+      desc: 'A fast web browser built on Chromium, the same engine as Chrome, made for Stick Hubs. It has tabs, tab groups, history, downloads, find on page and zoom, plus things only SwiftNet can do.',
       features: [
         'Arcade, plays offline: download Stick Physics and Age of War Mobile once, then play them with no internet.',
         'Opens BluePixel games: double-click a .bpx or .sl2 file and it plays right away.',
         'Stick Hubs built in: your messages, friend requests and notifications next to any page.',
         'Ad blocker: stops ads and trackers so pages load faster. Turn it off for any site.',
         'New tab page with a clock, the weather, search, your offline games and your favourite sites.',
-        'Badges, screenshots, picture in picture and six looks, from Windows 7 Aero to Stick Legions Carthage and Celts.',
+        'Badges, screenshots, picture in picture and nine looks, from Windows 7 Aero to Stick Legions Carthage and Celts.',
         'Ribbon like File Explorer: Home, View and Tools tabs with Windows 7 style icons. The blue File tab opens your settings.',
         'Claude panel: chat with Claude next to any page (with a free claude.ai account).',
-        'Private: your history and bookmarks stay on your computer.',
+        'Private: your history stays on your computer.',
+        'New in 1.5: tab groups. Right-click a tab, put it in a named, colored group, and click the group to fold it up.',
+        'New in 1.5: sleeping tabs. Tabs you haven\'t looked at for a while rest to save memory, and wake up where you left them.',
+        'New in 1.5: Dark Modern Orange, or Match Windows to switch between light and dark by itself. Plus a new logo and line icons everywhere.',
         'New in 1.4: the Modern Orange look, a new download page where you watch your files fly into a folder (with Pause), and a fix for tabs that kept loading forever.'
       ],
-      download: { app: 'swiftnet', windows: 111172548, 'mac-arm64': 119781575 },
-      shots: ['img/swiftnet-ribbon.jpg', 'img/swiftnet-file.jpg'],
-      whatsnew: 'Version 1.4: the Modern Orange look is the new default (Aero is still in Settings). The Downloads page shows your files flying into a folder, with the percent, time left, Pause and Cancel. Fixed: a tab could load forever, even Stick Hubs; now a page that stops answering shows a Try again page after 30 seconds. Version 1.3: plays .bpx games (Helvetic Script 2) and the Arcade now has Stick Physics and Age of War Mobile. Version 1.2: a File Explorer style ribbon with Home, View and Tools tabs and Windows 7 style icons. The blue File tab opens your settings: look, search engine, ad blocker and bookmarks bar.'
+      download: { app: 'swiftnet', windows: 110318982, 'mac-arm64': 118360104 },
+      shots: ['img/swiftnet-ribbon.jpg', 'img/swiftnet-dark.jpg'],
+      whatsnew: 'Version 1.5: a new logo (Stick Hubs branching out into everything, inside a globe), Forgejo-style line icons, tab groups, sleeping tabs, and Dark Modern Orange. Bookmarks are gone: the bookmarks you saved stay on your computer, untouched. Version 1.4: the Modern Orange look is the new default (Aero is still in Settings). The Downloads page shows your files flying into a folder, with the percent, time left, Pause and Cancel. Fixed: a tab could load forever, even Stick Hubs; now a page that stops answering shows a Try again page after 30 seconds. Version 1.3: plays .bpx games (Helvetic Script 2) and the Arcade now has Stick Physics and Age of War Mobile. Version 1.2: a File Explorer style ribbon with Home, View and Tools tabs and Windows 7 style icons. The blue File tab opens your settings: look, search engine, ad blocker and bookmarks bar.'
     },
     {
       id: 'hvs-office', kind: 'app', name: 'HVS Office', category: 'Productivity', publisher: 'Helvetic Software', version: '1.0', date: '2026',
