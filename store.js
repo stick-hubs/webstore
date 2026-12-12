@@ -104,6 +104,23 @@
   function listPage(title, sub, html) {
     main.innerHTML = '<h1>' + title + '</h1><p class="sub">' + sub + '</p><div style="margin-top:16px">' + html + '</div>';
   }
+  // Angles: the Web Store makes a one-time code, and the Angles app on your PC installs the app safely
+  var ANGLES_APPS = ['gitflare', 'swiftnet', 'mx-launcher', 'helvetic', 'hvs-office', 'media-player', 'lock-in-prayer'];
+  var ANGLES_API = 'https://stick-hubs-server.stickmanx2015.workers.dev/angles/code';
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-angles]'); if (!b) return;
+    var box = b.nextElementSibling, id = b.getAttribute('data-angles');
+    box.hidden = false; box.innerHTML = '<span class="sub">Making your code…</span>';
+    fetch(ANGLES_API, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ app: id }) })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || 'error'); return j; }); })
+      .then(function (j) {
+        box.innerHTML = '<div class="angles-code">' + esc(j.code) + '</div>' +
+          '<div class="sub">Type this code in <b>Angles</b> on your PC. It works once and ends in 10 minutes.</div>' +
+          '<div class="angles-line">Connect your Angles to Stick Hubs to download apps safely.</div>' +
+          '<a class="btn light" href="angles://install/' + esc(id) + '">Open Angles</a> <a class="angles-get" href="#/app/angles">Don\'t have Angles? Get it here</a>';
+      })
+      .catch(function () { box.innerHTML = '<span class="sub">Couldn\'t make a code right now. Try again, or use Get for Windows.</span>'; });
+  });
   function getButtons(a) {
     if (a.kind === 'web') {
       return '<a class="btn green big" href="' + esc(a.open) + '">Open</a>' + (a.more ? '<a class="btn light" href="' + esc(a.more) + '">Learn more</a>' : '');
@@ -118,6 +135,9 @@
     if (apk) {
       var ab = '<a class="btn ' + (MY === 'phone' ? 'green big' : 'light') + '" href="downloads/android/' + apk.name + '" download>Get for Android <small>' + (apk.size / 1048576).toFixed(1) + ' MB</small></a>';
       if (MY === 'phone') btns.unshift(ab); else btns.push(ab);
+    }
+    if (d.windows && ANGLES_APPS.indexOf(d.app) >= 0) {
+      btns.push('<button class="btn light angles-btn" type="button" data-angles="' + esc(d.app) + '">Install with Angles</button><div class="angles-box" hidden></div>');
     }
     return btns.join('') + '<span class="sub">' + (a.windowsOnly ? 'Windows only' : 'Mac (Intel): coming later') + '</span>';
   }

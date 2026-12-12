@@ -1,0 +1,13 @@
+{
+ "windows": {
+  "name": "Angles-Setup-1.0.0.exe",
+  "size": 108020510,
+  "sha256": "a0ba7d4936ee28fb9de3efa8ad332bd6d2d19d9bed1cb9ec0836e0524f4fe0ab",
+  "parts": [
+   "Angles-Setup-1.0.0.exe.part1",
+   "Angles-Setup-1.0.0.exe.part2",
+   "Angles-Setup-1.0.0.exe.part3"
+  ],
+  "version": "1.0.0"
+ }
+}

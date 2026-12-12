@@ -3,6 +3,25 @@ var STORE = {
   site: 'https://stick-hubs.github.io/',
   items: [
     {
+      id: 'angles', kind: 'app', name: 'Angles', category: 'Utilities', publisher: 'Helvetic Software', version: '1.0.0', isNew: true, date: '12 Dec 2026',
+      icon: 'img/angles.png', color: '#f97316',
+      tagline: 'Install and update Stick Hubs apps safely, and clean up old copies.',
+      desc: 'Angles is the safe way to get Stick Hubs apps on Windows. It downloads apps only from the Web Store and checks every download against the Web Store\'s fingerprint before installing anything. Updates are put next to your old version first, so a broken update never leaves you without the app. Angles also finds old copies of Stick Hubs apps in your Downloads, Desktop and Documents, and fixes shortcuts and taskbar pins that still open an old version.',
+      features: [
+        'Install with Angles: press the button on any app in the Web Store, type the code into Angles, and it installs the app for you. A code works once and ends after 10 minutes.',
+        'Fingerprint check: if even one byte of a download is wrong, Angles throws it away and installs nothing.',
+        'Updates: one place to see and install updates for all your Stick Hubs apps.',
+        'Old copies: finds old GitFlare, SwiftNet and other app files and moves the ones you tick to the Recycle Bin.',
+        'Fixes shortcuts and taskbar pins that still open an old copy.',
+        'The flying-files download panel, with Pause and Cancel.',
+        'Apps with their own Setup (like GitFlare) open their Setup, so you read and agree to their Terms yourself.'
+      ],
+      shots: ['img/angles-shot-1.jpg', 'img/angles-shot-2.jpg'],
+      download: { app: 'angles', windows: 108020510 },
+      windowsOnly: true,
+      note: 'Open Angles-Setup-1.0.0.exe and follow the steps. If Windows says "Windows protected your PC", press More info, then Run anyway (Angles isn\'t signed with a paid certificate).'
+    },
+    {
       id: 'gitflare', kind: 'app', name: 'GitFlare', category: 'Developer tools', publisher: 'Helvetic Software', version: '2.0.0', isNew: true, date: '12 Dec 2026',
       icon: 'img/gitflare.png', color: '#f05032',
       tagline: 'A file explorer with Git superpowers: history, branches and time travel.',

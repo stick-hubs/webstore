@@ -251,3 +251,10 @@ html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .shots img {
 html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) footer { border-top-color: var(--line); }
 @media (max-width: 640px) { html:is([data-skin="orange"],[data-skin="github"]):not([data-look]) .rail { background: #ffffff; border-top: 1px solid var(--line); } }
 html[data-skin="orange"]:not([data-look]) footer img[src$="helvetic-logo.png"] { content: url(/helvetic-logo-flat.svg); }
+
+/* Angles codes */
+.angles-box { border: 1px solid #fdba74; background: #fff7ed; border-radius: 8px; padding: 10px 12px; margin-top: 2px; display: grid; gap: 6px; }
+.angles-box[hidden] { display: none !important; }
+.angles-code { font: 700 24px ui-monospace, Consolas, monospace; letter-spacing: 3px; color: #9a3412; }
+.angles-line { font-size: 12px; color: #9a3412; }
+.angles-get { font-size: 12px; color: #c2410c; }
