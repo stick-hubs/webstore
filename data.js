@@ -95,7 +95,7 @@ var STORE = {
     },
     {
       id: 'swiftnet', kind: 'app', name: 'SwiftNet', category: 'Web browser', publisher: 'Helvetic Software', version: '1.5', isNew: true, date: '12 Dec 2026',
-      icon: '/downloads/swiftnet-icon.png', color: '#f97316',
+      icon: '/downloads/swiftnet-icon.png?v=2', color: '#f97316',
       tagline: 'A fast web browser made for Stick Hubs, with an offline game Arcade.',
       desc: 'A fast web browser built on Chromium, the same engine as Chrome, made for Stick Hubs. It has tabs, tab groups, history, downloads, find on page and zoom, plus things only SwiftNet can do.',
       features: [

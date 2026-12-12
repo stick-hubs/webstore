@@ -73,7 +73,7 @@
     { tag: 'New app', title: 'MX Launcher', text: 'All your BluePixel games in one place, played in the Flash-style MX Client.', href: '#/app/mx-launcher',
       bg: 'linear-gradient(120deg, #3a0a0e, #8a1a1e 55%, #e0463c)', art: 'img/mx-launcher.png' },
     { tag: 'Web browser', title: 'SwiftNet', text: 'A fast browser made for Stick Hubs, with an offline game Arcade.', href: '#/app/swiftnet',
-      bg: 'linear-gradient(120deg, #0f2f5c, #2a6ab8 55%, #7cc0f5)', art: '/downloads/swiftnet-icon.png' },
+      bg: 'linear-gradient(120deg, #1c1f24, #9a3412 55%, #f97316)', art: '/downloads/swiftnet-icon.png?v=2' },
     { tag: 'Game', title: 'Zombie Survival 2009', text: 'Survive 5 nights of zombies, alone or online with up to 10 friends.', href: '#/game/zombie-survival',
       bg: 'url(/games/zombie2009.jpg) center/cover' },
     { tag: 'Game', title: 'Stick Physics', text: 'A ragdoll sandbox: drag, throw, slice and blow things up.', href: '#/game/stick-physics',
