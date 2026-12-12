@@ -105,7 +105,7 @@
     main.innerHTML = '<h1>' + title + '</h1><p class="sub">' + sub + '</p><div style="margin-top:16px">' + html + '</div>';
   }
   // Angles: the Web Store makes a one-time code, and the Angles app on your PC installs the app safely
-  var ANGLES_APPS = ['gitflare', 'swiftnet', 'mx-launcher', 'helvetic', 'hvs-office', 'media-player', 'lock-in-prayer'];
+  var ANGLES_APPS = ['gitflare', 'swiftnet', 'mx-launcher', 'helvetic', 'hvs-office', 'media-player', 'lock-in-prayer', 'saxon'];
   var ANGLES_API = 'https://stick-hubs-server.stickmanx2015.workers.dev/angles/code';
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-angles]'); if (!b) return;

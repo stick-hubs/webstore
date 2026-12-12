@@ -1,12 +1,110 @@
 {
   "store": "https://stick-hubs.github.io/webstore/",
   "apps": [
-    { "id": "gitflare", "name": "GitFlare", "kind": "setup", "base": "https://stick-hubs.github.io/webstore/downloads/gitflare-2.0/", "icon": "https://stick-hubs.github.io/webstore/img/gitflare.png", "about": "File explorer with Git superpowers", "exeNames": ["gitflare.exe"], "setupNames": ["GitFlare-Setup-"] },
-    { "id": "swiftnet", "name": "SwiftNet", "kind": "portable", "exe": "SwiftNet.exe", "base": "https://stick-hubs.github.io/webstore/downloads/swiftnet-1.5/", "icon": "https://stick-hubs.github.io/downloads/swiftnet-icon.png?v=2", "about": "Fast web browser", "exeNames": ["SwiftNet-windows.exe", "SwiftNet.exe"] },
-    { "id": "mx-launcher", "name": "MX Launcher", "kind": "portable", "exe": "MX Launcher.exe", "base": "https://stick-hubs.github.io/webstore/downloads/mx-launcher-1.2/", "icon": "https://stick-hubs.github.io/webstore/img/mx-launcher.png", "about": "All your BluePixel games", "exeNames": ["MX-Launcher-windows.exe", "MX Launcher.exe"] },
-    { "id": "helvetic", "name": "Helvetic Script", "kind": "portable", "exe": "helvetic.exe", "base": "https://stick-hubs.github.io/webstore/downloads/helvetic-2.0/", "icon": "https://stick-hubs.github.io/webstore/img/helvetic.png", "about": "Write and run Helvetic Script", "exeNames": ["helvetic.exe"] },
-    { "id": "hvs-office", "name": "HVS Office", "kind": "portable", "exe": "HVS Office.exe", "base": "https://stick-hubs.github.io/downloads/hvs-office-1.0/", "icon": "https://stick-hubs.github.io/downloads/hvs-office-icon.png", "about": "Word, Excel and PowerPoint files", "exeNames": ["HVS-Office-windows.exe", "HVS Office.exe"] },
-    { "id": "media-player", "name": "Media Player", "kind": "portable", "exe": "Media Player.exe", "base": "https://stick-hubs.github.io/downloads/media-player-1.0/", "icon": "https://stick-hubs.github.io/downloads/media-player-icon.png", "about": "Music and video", "exeNames": ["Media-Player-windows.exe", "Media Player.exe"] },
-    { "id": "lock-in-prayer", "name": "Lock in: Prayer", "kind": "portable", "exe": "Lock in Prayer.exe", "base": "https://stick-hubs.github.io/downloads/lock-in-prayer-1.0/", "icon": "https://stick-hubs.github.io/downloads/lock-in-prayer-icon.png", "about": "Prayer times and focus", "exeNames": ["LockInPrayer-windows.exe", "Lock in Prayer.exe"] }
+    {
+      "id": "gitflare",
+      "name": "GitFlare",
+      "kind": "setup",
+      "base": "https://stick-hubs.github.io/webstore/downloads/gitflare-2.0/",
+      "icon": "https://stick-hubs.github.io/webstore/img/gitflare.png",
+      "about": "File explorer with Git superpowers",
+      "exeNames": [
+        "gitflare.exe"
+      ],
+      "setupNames": [
+        "GitFlare-Setup-"
+      ]
+    },
+    {
+      "id": "saxon",
+      "name": "Saxon",
+      "kind": "setup",
+      "base": "https://stick-hubs.github.io/webstore/downloads/saxon-1.0/",
+      "icon": "https://stick-hubs.github.io/webstore/img/saxon.png",
+      "about": "Guards your PC with Windows Security",
+      "exeNames": [
+        "saxon.exe"
+      ],
+      "setupNames": [
+        "Saxon-Setup-"
+      ]
+    },
+    {
+      "id": "swiftnet",
+      "name": "SwiftNet",
+      "kind": "portable",
+      "exe": "SwiftNet.exe",
+      "base": "https://stick-hubs.github.io/webstore/downloads/swiftnet-1.5/",
+      "icon": "https://stick-hubs.github.io/downloads/swiftnet-icon.png?v=2",
+      "about": "Fast web browser",
+      "exeNames": [
+        "SwiftNet-windows.exe",
+        "SwiftNet.exe"
+      ]
+    },
+    {
+      "id": "mx-launcher",
+      "name": "MX Launcher",
+      "kind": "portable",
+      "exe": "MX Launcher.exe",
+      "base": "https://stick-hubs.github.io/webstore/downloads/mx-launcher-1.2/",
+      "icon": "https://stick-hubs.github.io/webstore/img/mx-launcher.png",
+      "about": "All your BluePixel games",
+      "exeNames": [
+        "MX-Launcher-windows.exe",
+        "MX Launcher.exe"
+      ]
+    },
+    {
+      "id": "helvetic",
+      "name": "Helvetic Script",
+      "kind": "portable",
+      "exe": "helvetic.exe",
+      "base": "https://stick-hubs.github.io/webstore/downloads/helvetic-2.0/",
+      "icon": "https://stick-hubs.github.io/webstore/img/helvetic.png",
+      "about": "Write and run Helvetic Script",
+      "exeNames": [
+        "helvetic.exe"
+      ]
+    },
+    {
+      "id": "hvs-office",
+      "name": "HVS Office",
+      "kind": "portable",
+      "exe": "HVS Office.exe",
+      "base": "https://stick-hubs.github.io/downloads/hvs-office-1.0/",
+      "icon": "https://stick-hubs.github.io/downloads/hvs-office-icon.png",
+      "about": "Word, Excel and PowerPoint files",
+      "exeNames": [
+        "HVS-Office-windows.exe",
+        "HVS Office.exe"
+      ]
+    },
+    {
+      "id": "media-player",
+      "name": "Media Player",
+      "kind": "portable",
+      "exe": "Media Player.exe",
+      "base": "https://stick-hubs.github.io/downloads/media-player-1.0/",
+      "icon": "https://stick-hubs.github.io/downloads/media-player-icon.png",
+      "about": "Music and video",
+      "exeNames": [
+        "Media-Player-windows.exe",
+        "Media Player.exe"
+      ]
+    },
+    {
+      "id": "lock-in-prayer",
+      "name": "Lock in: Prayer",
+      "kind": "portable",
+      "exe": "Lock in Prayer.exe",
+      "base": "https://stick-hubs.github.io/downloads/lock-in-prayer-1.0/",
+      "icon": "https://stick-hubs.github.io/downloads/lock-in-prayer-icon.png",
+      "about": "Prayer times and focus",
+      "exeNames": [
+        "LockInPrayer-windows.exe",
+        "Lock in Prayer.exe"
+      ]
+    }
   ]
 }

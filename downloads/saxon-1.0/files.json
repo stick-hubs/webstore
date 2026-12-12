@@ -1,0 +1,13 @@
+{
+ "windows": {
+  "name": "Saxon-Setup-1.0.0.exe",
+  "size": 107993967,
+  "sha256": "4d80d1872361bc9ca06d8a9cc3c3ee042463f11deb571b69d11954c4f08be696",
+  "parts": [
+   "Saxon-Setup-1.0.0.exe.part1",
+   "Saxon-Setup-1.0.0.exe.part2",
+   "Saxon-Setup-1.0.0.exe.part3"
+  ],
+  "version": "1.0.0"
+ }
+}

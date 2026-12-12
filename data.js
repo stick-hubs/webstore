@@ -3,6 +3,25 @@ var STORE = {
   site: 'https://stick-hubs.github.io/',
   items: [
     {
+      id: 'saxon', kind: 'app', name: 'Saxon', category: 'Security', publisher: 'Connexion', version: '1.0.0', isNew: true, date: '12 Dec 2026',
+      icon: 'img/saxon.png', color: '#f97316',
+      tagline: 'Guards your PC together with Windows Security.',
+      desc: 'Saxon guards your Windows PC. It works together with Windows Security (Microsoft Defender), which does the real virus checking, and adds its own checks for tricky files: programs pretending to be pictures, scam names like free Robux generators, and scripts that start with Windows. Watch your files fly into the Saxon folder while it scans, with a check for safe files and a cross for threats. Saxon never turns Windows Security off and never deletes anything without you.',
+      features: [
+        'Quick scan, Full scan, or scan any folder.',
+        'Windows Security looks inside every file for viruses; Saxon adds its own checks for tricky files.',
+        'The flying-files scan: a green check for safe files, a red cross for threats, and a progress bar with everything you need to know.',
+        'Quarantine: tricky files are scrambled so they can\'t run, and you can restore them any time.',
+        '"It\'s mine" tells Saxon to stop warning about a file you trust.',
+        '+10 XP once a day for a finished scan when you connect your Stick Hubs account.',
+        'Free, no ads, and no scary "upgrade now" warnings, ever.'
+      ],
+      shots: ['img/saxon-shot-1.jpg', 'img/saxon-shot-2.jpg'],
+      download: { app: 'saxon', windows: 107993967 },
+      windowsOnly: true,
+      note: 'Open Saxon-Setup-1.0.0.exe and follow the steps. If Windows says "Windows protected your PC", press More info, then Run anyway (Saxon isn\'t signed with a paid certificate). Keep Windows Security on: Saxon works together with it.'
+    },
+    {
       id: 'angles', kind: 'app', name: 'Angles', category: 'Utilities', publisher: 'Connexion', version: '1.0.1', isNew: true, date: '12 Dec 2026',
       icon: 'img/angles.png', color: '#f97316',
       tagline: 'Install and update Stick Hubs apps safely, and clean up old copies.',
