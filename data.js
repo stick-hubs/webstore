@@ -3,7 +3,7 @@ var STORE = {
   site: 'https://stick-hubs.github.io/',
   items: [
     {
-      id: 'angles', kind: 'app', name: 'Angles', category: 'Utilities', publisher: 'Helvetic Software', version: '1.0.0', isNew: true, date: '12 Dec 2026',
+      id: 'angles', kind: 'app', name: 'Angles', category: 'Utilities', publisher: 'Helvetic Software', version: '1.0.1', isNew: true, date: '12 Dec 2026',
       icon: 'img/angles.png', color: '#f97316',
       tagline: 'Install and update Stick Hubs apps safely, and clean up old copies.',
       desc: 'Angles is the safe way to get Stick Hubs apps on Windows. It downloads apps only from the Web Store and checks every download against the Web Store\'s fingerprint before installing anything. Updates are put next to your old version first, so a broken update never leaves you without the app. Angles also finds old copies of Stick Hubs apps in your Downloads, Desktop and Documents, and fixes shortcuts and taskbar pins that still open an old version.',
@@ -17,12 +17,12 @@ var STORE = {
         'Apps with their own Setup (like GitFlare) open their Setup, so you read and agree to their Terms yourself.'
       ],
       shots: ['img/angles-shot-1.jpg', 'img/angles-shot-2.jpg'],
-      download: { app: 'angles', windows: 108020510 },
+      download: { app: 'angles', windows: 108020458 },
       windowsOnly: true,
-      note: 'Open Angles-Setup-1.0.0.exe and follow the steps. If Windows says "Windows protected your PC", press More info, then Run anyway (Angles isn\'t signed with a paid certificate).'
+      note: 'Open Angles-Setup-1.0.1.exe and follow the steps. If Windows says "Windows protected your PC", press More info, then Run anyway (Angles isn\'t signed with a paid certificate).'
     },
     {
-      id: 'gitflare', kind: 'app', name: 'GitFlare', category: 'Developer tools', publisher: 'Helvetic Software', version: '2.0.0', isNew: true, date: '12 Dec 2026',
+      id: 'gitflare', kind: 'app', name: 'GitFlare', category: 'Developer tools', publisher: 'Helvetic Software', version: '2.0.1', isNew: true, date: '12 Dec 2026',
       icon: 'img/gitflare.png', color: '#f05032',
       tagline: 'A file explorer with Git superpowers: history, branches and time travel.',
       desc: 'GitFlare looks like the Windows 7 Explorer with a GitHub style, and it has three drives. Windows (C:) shows the folders you allow. CI/CD Cloud (D:) shows your Ci/Cd cloud files after you sign in with Skyclouds. GitFlare (G:) is Git storage: every change is saved, so you can see the history of any file, compare versions in green and red, try ideas on a branch, and time travel to how a project looked on any day. On G:, capital letters count, so File.txt and file.txt can live side by side, and GitFlare warns you before copying them to Windows. It can also clone, push and pull repositories on GitHub and Bitbucket.',
@@ -50,9 +50,9 @@ var STORE = {
         'New in 2.0: the Modern Orange look, and real drag and drop like Explorer: drag files, and whole folders from Windows (C:), out to the desktop or any app.'
       ],
       shots: ['img/gitflare-shot-1.jpg', 'img/gitflare-shot-2.jpg'],
-      download: { app: 'gitflare', windows: 108164411 },
+      download: { app: 'gitflare', windows: 108121301 },
       windowsOnly: true,
-      note: 'Open GitFlare-Setup-2.0.0.exe and follow the steps. If Windows says "Windows protected your PC", press More info, then Run anyway (GitFlare isn\'t signed with a paid certificate). Updating from an older GitFlare keeps your G: drive. Git logo by Jason Long, CC BY 3.0.'
+      note: 'Open GitFlare-Setup-2.0.1.exe and follow the steps. If Windows says "Windows protected your PC", press More info, then Run anyway (GitFlare isn\'t signed with a paid certificate). Updating from an older GitFlare keeps your G: drive. Git logo by Jason Long, CC BY 3.0.'
     },
     {
       id: 'helvetic', kind: 'app', name: 'Helvetic Script', category: 'Developer tools', publisher: 'Helvetic Software', version: '2.0.0', isNew: true, date: '11 Dec 2026',
