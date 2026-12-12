@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd0ff"/><stop offset=".48" stop-color="#3b8fe0"/><stop offset=".5" stop-color="#1d63b8"/><stop offset="1" stop-color="#2f7fd6"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<path d="M22 20 V15 a10 10 0 0 1 20 0 V20" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M22 20 V15 a10 10 0 0 1 20 0 V20" fill="none" stroke="#1b4f8f" stroke-width="2" stroke-linecap="round"/>
+<rect x="8" y="19" width="48" height="40" rx="7" fill="url(#b)" stroke="#123f75" stroke-width="2"/>
+<rect x="10" y="21" width="44" height="17" rx="5" fill="url(#s)"/>
+<polygon points="32.0,29.0 35.1,36.8 43.4,37.3 36.9,42.6 39.1,50.7 32.0,46.2 24.9,50.7 27.1,42.6 20.6,37.3 28.9,36.8" fill="#ffcf3f" stroke="#a86b00" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>
