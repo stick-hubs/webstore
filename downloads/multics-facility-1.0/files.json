@@ -1,0 +1,11 @@
+{
+ "windows": {
+  "name": "MulticsFacility.zip",
+  "size": 3402068,
+  "sha256": "f2b9ec34dff923ebf88dec3ae2d56ff7e21ea5963ef7dafe21b639b252fc4ac0",
+  "parts": [
+   "MulticsFacility.zip.part1"
+  ],
+  "version": "1.0"
+ }
+}

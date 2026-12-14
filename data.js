@@ -3,6 +3,27 @@ var STORE = {
   site: 'https://stick-hubs.github.io/',
   items: [
     {
+      id: 'multics', kind: 'app', name: 'Multics Facility', category: 'Games', publisher: 'Connexion', version: '1.0', isNew: true, date: '14 Dec 2026',
+      icon: 'img/multics.png', color: '#f06e14',
+      tagline: 'Escape a nuclear research facility gone wrong. A first-person action game made with Open Tech.',
+      desc: 'December 14, 2026, 02:13. John is the night technician at Multics Research\'s nuclear facility, and the SENTRY security robots were just updated... now they think he is the intruder. Fight through the facility with a wrench, a 9mm pistol, an SMG and a pump shotgun, use DOS/CX-11 terminals to open locked doors, and find out who is really behind it. Made with Open Tech, the free and open source game engine by Connexion.',
+      features: [
+        'Chapter 1: SENTRY lockdown. Escape the robots and reach the service lift.',
+        'Chapter 2: Sector B, the reactor level. An explosion, the Militian Lab A1 Group, and something coming through the wall.',
+        'Four weapons with magazines and reloading: wrench, 9mm pistol, SMG and pump shotgun (loads one shell at a time).',
+        'A classic first-person HUD: health and armor, ammo, and a weapon-slot menu that pops up when you switch.',
+        'Use the green DOS/CX-11 terminals (press E) to read logs and unlock doors.',
+        'Robots break into scrap, aliens burst into green goo, soldiers fall and fade away. No blood.',
+        'Your weapons carry over from Chapter 1 to Chapter 2.',
+        'Free and open source: the code is inside the download (GNU GPL).',
+        'Chapter 3, Lab A1, is coming later.'
+      ],
+      shots: ['img/multics-shot-1.jpg', 'img/multics-shot-2.jpg', 'img/multics-shot-3.jpg', 'img/multics-shot-4.jpg'],
+      download: { app: 'multics', windows: 3402068 },
+      windowsOnly: true,
+      note: 'Unzip MulticsFacility.zip, then double-click Open Tech.exe inside the folder. Keys: WASD walk, mouse look, left click fire, R reload, E use, 1-3 weapons, Esc menu. Has cartoon fighting with robots, aliens and soldiers (no blood).'
+    },
+    {
       id: 'saxon', kind: 'app', name: 'Saxon', category: 'Security', publisher: 'Connexion', version: '1.0.0', isNew: true, date: '12 Dec 2026',
       icon: 'img/saxon.png', color: '#f97316',
       tagline: 'Guards your PC together with Windows Security.',

@@ -87,6 +87,7 @@ html:not([data-skin="orange"]):not([data-skin="github"]) .fly { display: none; }
   var params = new URLSearchParams(location.search);
   var APPS = {
     'mx-launcher': { name: 'MX Launcher', base: 'downloads/mx-launcher-1.2/', back: './#/app/mx-launcher', win: 'MX-Launcher-windows.exe', icon: 'img/mx-launcher.png' },
+    multics: { name: 'Multics Facility', base: 'downloads/multics-facility-1.0/', back: './#/app/multics', win: 'MulticsFacility.zip', icon: 'img/multics.png' },
     saxon: { name: 'Saxon', base: 'downloads/saxon-1.0/', back: './#/app/saxon', win: 'Saxon-Setup-1.0.0.exe', icon: 'img/saxon.png' },
     angles: { name: 'Angles', base: 'downloads/angles-1.0/', back: './#/app/angles', win: 'Angles-Setup-1.0.1.exe', icon: 'img/angles.png' },
     gitflare: { name: 'GitFlare', base: 'downloads/gitflare-2.1/', back: './#/app/gitflare', win: 'GitFlare-Setup-2.1.0.exe', icon: 'img/gitflare.png' },
@@ -101,7 +102,7 @@ html:not([data-skin="orange"]):not([data-skin="github"]) .fly { display: none; }
   var key = params.get('file');
   if (A) {
     HELP = {
-      'windows': 'Open <b>' + A.win + '</b> from your Downloads. ' + (/setup/i.test(A.win) ? 'Read and agree to the Terms, then follow the steps.' : 'No install needed.') + ' If Windows says it protected your PC, click <b>More info</b>, then <b>Run anyway</b>.',
+      'windows': (/\.zip$/i.test(A.win) ? 'Unzip <b>' + A.win + '</b> from your Downloads, open the folder and double-click <b>Open Tech.exe</b>. No install needed.' : 'Open <b>' + A.win + '</b> from your Downloads. ' + (/setup/i.test(A.win) ? 'Read and agree to the Terms, then follow the steps.' : 'No install needed.')) + ' If Windows says it protected your PC, click <b>More info</b>, then <b>Run anyway</b>.',
       'mac-arm64': 'Open the zip in your Downloads, drag <b>' + A.name + '</b> to Applications, then right-click it and choose <b>Open</b> the first time.'
     };
     document.title = 'Download ' + A.name + ' · Stick Hubs';
