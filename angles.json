@@ -5,7 +5,7 @@
       "id": "gitflare",
       "name": "GitFlare",
       "kind": "setup",
-      "base": "https://stick-hubs.github.io/webstore/downloads/gitflare-2.1/",
+      "base": "https://stick-hubs.github.io/webstore/downloads/gitflare-2.1.1/",
       "icon": "https://stick-hubs.github.io/webstore/img/gitflare.png",
       "about": "File explorer with Git superpowers",
       "exeNames": [
